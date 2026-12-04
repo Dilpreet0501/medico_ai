@@ -1,0 +1,127 @@
+{
+  "num_queries": 60,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "reranker_model": "ms-marco-MiniLM-L-12-v2",
+  "modes": {
+    "bm25": {
+      "hit_1": 0.7,
+      "recall_3": 0.825,
+      "recall_5": 0.8667,
+      "mrr_5": 0.7875,
+      "ndcg_5": 0.7854,
+      "avg_latency_ms": 4.88,
+      "by_category": {
+        "abnormal_interpretation": {
+          "recall_5": 1.0,
+          "mrr_5": 0.9028
+        },
+        "acronym_alias": {
+          "recall_5": 1.0,
+          "mrr_5": 0.9583
+        },
+        "confusable_lookalikes": {
+          "recall_5": 0.7917,
+          "mrr_5": 0.9167
+        },
+        "noisy_typos_vague": {
+          "recall_5": 0.5417,
+          "mrr_5": 0.4236
+        },
+        "patient_language": {
+          "recall_5": 1.0,
+          "mrr_5": 0.7361
+        }
+      }
+    },
+    "dense": {
+      "hit_1": 0.8833,
+      "recall_3": 0.8944,
+      "recall_5": 0.9333,
+      "mrr_5": 0.9139,
+      "ndcg_5": 0.8891,
+      "avg_latency_ms": 14.96,
+      "by_category": {
+        "abnormal_interpretation": {
+          "recall_5": 1.0,
+          "mrr_5": 1.0
+        },
+        "acronym_alias": {
+          "recall_5": 1.0,
+          "mrr_5": 0.9444
+        },
+        "confusable_lookalikes": {
+          "recall_5": 0.9167,
+          "mrr_5": 1.0
+        },
+        "noisy_typos_vague": {
+          "recall_5": 0.7917,
+          "mrr_5": 0.8333
+        },
+        "patient_language": {
+          "recall_5": 0.9583,
+          "mrr_5": 0.7917
+        }
+      }
+    },
+    "hybrid": {
+      "hit_1": 0.85,
+      "recall_3": 0.8444,
+      "recall_5": 0.8861,
+      "mrr_5": 0.8833,
+      "ndcg_5": 0.8564,
+      "avg_latency_ms": 18.18,
+      "by_category": {
+        "abnormal_interpretation": {
+          "recall_5": 1.0,
+          "mrr_5": 1.0
+        },
+        "acronym_alias": {
+          "recall_5": 1.0,
+          "mrr_5": 1.0
+        },
+        "confusable_lookalikes": {
+          "recall_5": 0.75,
+          "mrr_5": 0.9167
+        },
+        "noisy_typos_vague": {
+          "recall_5": 0.6806,
+          "mrr_5": 0.5833
+        },
+        "patient_language": {
+          "recall_5": 1.0,
+          "mrr_5": 0.9167
+        }
+      }
+    },
+    "hybrid_rerank": {
+      "hit_1": 0.8833,
+      "recall_3": 0.925,
+      "recall_5": 0.9417,
+      "mrr_5": 0.9167,
+      "ndcg_5": 0.9038,
+      "avg_latency_ms": 1402.58,
+      "by_category": {
+        "abnormal_interpretation": {
+          "recall_5": 1.0,
+          "mrr_5": 0.9583
+        },
+        "acronym_alias": {
+          "recall_5": 1.0,
+          "mrr_5": 1.0
+        },
+        "confusable_lookalikes": {
+          "recall_5": 0.875,
+          "mrr_5": 0.9444
+        },
+        "noisy_typos_vague": {
+          "recall_5": 0.8333,
+          "mrr_5": 0.8333
+        },
+        "patient_language": {
+          "recall_5": 1.0,
+          "mrr_5": 0.8472
+        }
+      }
+    }
+  }
+}

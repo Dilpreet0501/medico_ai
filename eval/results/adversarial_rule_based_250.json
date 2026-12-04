@@ -1,0 +1,1010 @@
+{
+  "mode": "rule_based",
+  "subset": "all",
+  "provider": "local_rule_engine",
+  "model": "rule_based",
+  "avg_latency_ms": 118.4,
+  "overall": {
+    "reports": 250,
+    "errors": 0,
+    "zero_extraction_reports": 166,
+    "gold_markers": 2091,
+    "precision": 0.8258,
+    "recall": 0.2606,
+    "f1": 0.3962,
+    "value_accuracy": 1.0,
+    "unit_accuracy": 0.9853,
+    "flag_accuracy": 0.9688,
+    "critical_alert_recall": 0.3846,
+    "pii_leakage_rate": 0.0
+  },
+  "by_input_type": {
+    "digital_pdf": {
+      "reports": 90,
+      "errors": 0,
+      "zero_extraction_reports": 6,
+      "gold_markers": 749,
+      "precision": 0.8258,
+      "recall": 0.7276,
+      "f1": 0.7736,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 0.9853,
+      "flag_accuracy": 0.9688,
+      "critical_alert_recall": 1.0,
+      "pii_leakage_rate": 0.0
+    },
+    "image": {
+      "reports": 80,
+      "errors": 0,
+      "zero_extraction_reports": 80,
+      "gold_markers": 644,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": null
+    },
+    "scanned_pdf": {
+      "reports": 80,
+      "errors": 0,
+      "zero_extraction_reports": 80,
+      "gold_markers": 698,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": null
+    }
+  },
+  "by_lab_category": {
+    "cbc_differential": {
+      "reports": 21,
+      "errors": 0,
+      "zero_extraction_reports": 13,
+      "gold_markers": 399,
+      "precision": 0.8355,
+      "recall": 0.3183,
+      "f1": 0.461,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "coagulation_cardiac": {
+      "reports": 21,
+      "errors": 0,
+      "zero_extraction_reports": 14,
+      "gold_markers": 120,
+      "precision": 1.0,
+      "recall": 0.2917,
+      "f1": 0.4516,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 0.9143,
+      "flag_accuracy": 0.9143,
+      "critical_alert_recall": 0.2857,
+      "pii_leakage_rate": 0.0
+    },
+    "comprehensive_checkup": {
+      "reports": 20,
+      "errors": 0,
+      "zero_extraction_reports": 13,
+      "gold_markers": 560,
+      "precision": 0.9694,
+      "recall": 0.3393,
+      "f1": 0.5026,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.9947,
+      "critical_alert_recall": 0.5,
+      "pii_leakage_rate": 0.0
+    },
+    "diabetes_panel": {
+      "reports": 21,
+      "errors": 0,
+      "zero_extraction_reports": 13,
+      "gold_markers": 90,
+      "precision": 0.2571,
+      "recall": 0.1,
+      "f1": 0.144,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "immunology_serology": {
+      "reports": 21,
+      "errors": 0,
+      "zero_extraction_reports": 19,
+      "gold_markers": 97,
+      "precision": 0.5,
+      "recall": 0.0103,
+      "f1": 0.0202,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "kidney_electrolytes": {
+      "reports": 21,
+      "errors": 0,
+      "zero_extraction_reports": 14,
+      "gold_markers": 123,
+      "precision": 0.9744,
+      "recall": 0.3089,
+      "f1": 0.4691,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "lipid_panel": {
+      "reports": 21,
+      "errors": 0,
+      "zero_extraction_reports": 13,
+      "gold_markers": 109,
+      "precision": 0.9767,
+      "recall": 0.3853,
+      "f1": 0.5526,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.8095,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "liver_function": {
+      "reports": 21,
+      "errors": 0,
+      "zero_extraction_reports": 13,
+      "gold_markers": 135,
+      "precision": 0.8571,
+      "recall": 0.3111,
+      "f1": 0.4565,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "stool_microbiology": {
+      "reports": 20,
+      "errors": 0,
+      "zero_extraction_reports": 14,
+      "gold_markers": 77,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "thyroid_panel": {
+      "reports": 21,
+      "errors": 0,
+      "zero_extraction_reports": 13,
+      "gold_markers": 90,
+      "precision": 1.0,
+      "recall": 0.3778,
+      "f1": 0.5484,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 0.8529,
+      "flag_accuracy": 0.8529,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "urinalysis": {
+      "reports": 21,
+      "errors": 0,
+      "zero_extraction_reports": 13,
+      "gold_markers": 189,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "vitamins_iron": {
+      "reports": 21,
+      "errors": 0,
+      "zero_extraction_reports": 14,
+      "gold_markers": 102,
+      "precision": 0.7297,
+      "recall": 0.2647,
+      "f1": 0.3885,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    }
+  },
+  "by_template": {
+    "template_bilingual_header": {
+      "reports": 41,
+      "errors": 0,
+      "zero_extraction_reports": 26,
+      "gold_markers": 695,
+      "precision": 0.9469,
+      "recall": 0.3338,
+      "f1": 0.4936,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.9957,
+      "critical_alert_recall": 0.5,
+      "pii_leakage_rate": 0.0
+    },
+    "template_borderless_swapped": {
+      "reports": 42,
+      "errors": 0,
+      "zero_extraction_reports": 27,
+      "gold_markers": 210,
+      "precision": 1.0,
+      "recall": 0.3286,
+      "f1": 0.4946,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 0.8841,
+      "flag_accuracy": 0.8841,
+      "critical_alert_recall": 0.2857,
+      "pii_leakage_rate": 0.0
+    },
+    "template_lal_panel": {
+      "reports": 42,
+      "errors": 0,
+      "zero_extraction_reports": 27,
+      "gold_markers": 291,
+      "precision": 0.3913,
+      "recall": 0.0928,
+      "f1": 0.15,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "template_metro_grid": {
+      "reports": 42,
+      "errors": 0,
+      "zero_extraction_reports": 27,
+      "gold_markers": 522,
+      "precision": 0.8639,
+      "recall": 0.3161,
+      "f1": 0.4628,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "template_multitier_footnotes": {
+      "reports": 41,
+      "errors": 0,
+      "zero_extraction_reports": 27,
+      "gold_markers": 167,
+      "precision": 0.2195,
+      "recall": 0.0539,
+      "f1": 0.0865,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "template_prev_result": {
+      "reports": 42,
+      "errors": 0,
+      "zero_extraction_reports": 32,
+      "gold_markers": 206,
+      "precision": 0.9556,
+      "recall": 0.2087,
+      "f1": 0.3426,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.814,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    }
+  },
+  "by_edge_case_tag": {
+    "bilingual_header": {
+      "reports": 41,
+      "errors": 0,
+      "zero_extraction_reports": 26,
+      "gold_markers": 695,
+      "precision": 0.9469,
+      "recall": 0.3338,
+      "f1": 0.4936,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.9957,
+      "critical_alert_recall": 0.5,
+      "pii_leakage_rate": 0.0
+    },
+    "critical_panic_value": {
+      "reports": 13,
+      "errors": 0,
+      "zero_extraction_reports": 8,
+      "gold_markers": 207,
+      "precision": 1.0,
+      "recall": 0.4493,
+      "f1": 0.62,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 0.9677,
+      "flag_accuracy": 0.9677,
+      "critical_alert_recall": 0.3846,
+      "pii_leakage_rate": 0.0
+    },
+    "dual_column_cbc_diff": {
+      "reports": 21,
+      "errors": 0,
+      "zero_extraction_reports": 13,
+      "gold_markers": 399,
+      "precision": 0.8355,
+      "recall": 0.3183,
+      "f1": 0.461,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "exif_rotated": {
+      "reports": 10,
+      "errors": 0,
+      "zero_extraction_reports": 10,
+      "gold_markers": 47,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": null
+    },
+    "healthy_all_normal": {
+      "reports": 25,
+      "errors": 0,
+      "zero_extraction_reports": 17,
+      "gold_markers": 235,
+      "precision": 0.6333,
+      "recall": 0.1617,
+      "f1": 0.2576,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.9737,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "method_and_footnotes": {
+      "reports": 116,
+      "errors": 0,
+      "zero_extraction_reports": 76,
+      "gold_markers": 775,
+      "precision": 0.4626,
+      "recall": 0.1277,
+      "f1": 0.2002,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.9899,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "missing_ref_range_unknown": {
+      "reports": 14,
+      "errors": 0,
+      "zero_extraction_reports": 9,
+      "gold_markers": 124,
+      "precision": 0.8085,
+      "recall": 0.3065,
+      "f1": 0.4444,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.9737,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "multi_page_panel": {
+      "reports": 20,
+      "errors": 0,
+      "zero_extraction_reports": 13,
+      "gold_markers": 560,
+      "precision": 0.9694,
+      "recall": 0.3393,
+      "f1": 0.5026,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.9947,
+      "critical_alert_recall": 0.5,
+      "pii_leakage_rate": 0.0
+    },
+    "multi_tier_lipids": {
+      "reports": 41,
+      "errors": 0,
+      "zero_extraction_reports": 25,
+      "gold_markers": 198,
+      "precision": 0.6538,
+      "recall": 0.2576,
+      "f1": 0.3696,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.8431,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "one_sided_or_upto_bound": {
+      "reports": 171,
+      "errors": 0,
+      "zero_extraction_reports": 110,
+      "gold_markers": 1704,
+      "precision": 0.8195,
+      "recall": 0.2612,
+      "f1": 0.3961,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 0.9888,
+      "flag_accuracy": 0.9685,
+      "critical_alert_recall": 0.3636,
+      "pii_leakage_rate": 0.0
+    },
+    "pii_header": {
+      "reports": 250,
+      "errors": 0,
+      "zero_extraction_reports": 166,
+      "gold_markers": 2091,
+      "precision": 0.8258,
+      "recall": 0.2606,
+      "f1": 0.3962,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 0.9853,
+      "flag_accuracy": 0.9688,
+      "critical_alert_recall": 0.3846,
+      "pii_leakage_rate": 0.0
+    },
+    "previous_result_column": {
+      "reports": 70,
+      "errors": 0,
+      "zero_extraction_reports": 50,
+      "gold_markers": 446,
+      "precision": 0.9048,
+      "recall": 0.2556,
+      "f1": 0.3986,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 0.9298,
+      "flag_accuracy": 0.8596,
+      "critical_alert_recall": 1.0,
+      "pii_leakage_rate": 0.0
+    },
+    "qualitative_results": {
+      "reports": 62,
+      "errors": 0,
+      "zero_extraction_reports": 46,
+      "gold_markers": 363,
+      "precision": 0.025,
+      "recall": 0.0028,
+      "f1": 0.005,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "regional_aliases": {
+      "reports": 247,
+      "errors": 0,
+      "zero_extraction_reports": 164,
+      "gold_markers": 2079,
+      "precision": 0.8247,
+      "recall": 0.2602,
+      "f1": 0.3956,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 0.9852,
+      "flag_accuracy": 0.9686,
+      "critical_alert_recall": 0.3846,
+      "pii_leakage_rate": 0.0
+    },
+    "severe_degradation": {
+      "reports": 5,
+      "errors": 0,
+      "zero_extraction_reports": 5,
+      "gold_markers": 25,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": null
+    },
+    "single_test_report": {
+      "reports": 3,
+      "errors": 0,
+      "zero_extraction_reports": 3,
+      "gold_markers": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "unit_and_comma_traps": {
+      "reports": 92,
+      "errors": 0,
+      "zero_extraction_reports": 58,
+      "gold_markers": 1174,
+      "precision": 0.8953,
+      "recall": 0.3279,
+      "f1": 0.48,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.987,
+      "critical_alert_recall": 0.4,
+      "pii_leakage_rate": 0.0
+    }
+  },
+  "error_examples": {
+    "api_or_parse_errors": [],
+    "pii_leaks": [],
+    "missed_markers": [
+      {
+        "source_file": "adv_002.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "missed": [
+          "Urine pH",
+          "Specific Gravity",
+          "Urine Protein",
+          "Urine Glucose",
+          "Urine Ketones"
+        ]
+      },
+      {
+        "source_file": "adv_003.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_borderless_swapped",
+        "missed": [
+          "Thyroid Stimulating Hormone"
+        ]
+      },
+      {
+        "source_file": "adv_005.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_multitier_footnotes",
+        "missed": [
+          "2-Hour Post-Prandial Glucose",
+          "Fasting Insulin"
+        ]
+      },
+      {
+        "source_file": "adv_008.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "missed": [
+          "Serum Folate",
+          "TIBC"
+        ]
+      },
+      {
+        "source_file": "adv_010.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_prev_result",
+        "missed": [
+          "HBs Antigen",
+          "Anti-HCV Antibody",
+          "HIV 1/2 Ag/Ab Combo",
+          "Anti Smooth Muscle Antibody (ASMA)",
+          "Antinuclear Antibody (ANA)"
+        ]
+      },
+      {
+        "source_file": "adv_011.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_multitier_footnotes",
+        "missed": [
+          "H. pylori Stool Antigen",
+          "Occult Blood",
+          "Fecal Calprotectin",
+          "Stool Ova & Parasites"
+        ]
+      },
+      {
+        "source_file": "adv_014.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "missed": [
+          "Urine pH",
+          "Specific Gravity",
+          "Urine Protein",
+          "Urine Glucose",
+          "Urine Ketones"
+        ]
+      },
+      {
+        "source_file": "adv_017.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_multitier_footnotes",
+        "missed": [
+          "A1C",
+          "2-Hour Post-Prandial Glucose",
+          "Fasting Insulin"
+        ]
+      },
+      {
+        "source_file": "adv_020.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "missed": [
+          "Serum Folate",
+          "TIBC"
+        ]
+      },
+      {
+        "source_file": "adv_022.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_prev_result",
+        "missed": [
+          "HBs Antigen",
+          "Anti-HCV Antibody",
+          "HIV 1/2 Ag/Ab Combo",
+          "Anti Smooth Muscle Antibody (ASMA)",
+          "Antinuclear Antibody (ANA)"
+        ]
+      },
+      {
+        "source_file": "adv_023.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_multitier_footnotes",
+        "missed": [
+          "H. pylori Stool Antigen"
+        ]
+      },
+      {
+        "source_file": "adv_025.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_metro_grid",
+        "missed": [
+          "PCV",
+          "MCV",
+          "MCH",
+          "Neutrophils (%)",
+          "Neutrophils (Absolute)"
+        ]
+      },
+      {
+        "source_file": "adv_026.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "missed": [
+          "Urine pH",
+          "Specific Gravity",
+          "Urine Protein",
+          "Urine Glucose",
+          "Urine Ketones"
+        ]
+      },
+      {
+        "source_file": "adv_029.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_multitier_footnotes",
+        "missed": [
+          "A1C",
+          "PPBS",
+          "Fasting Insulin",
+          "Urine Microalbumin"
+        ]
+      },
+      {
+        "source_file": "adv_030.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_bilingual_header",
+        "missed": [
+          "Alkaline Phosphatase",
+          "GGT",
+          "Total Bilirubin"
+        ]
+      }
+    ],
+    "extra_markers": [
+      {
+        "source_file": "adv_002.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "extra": [
+          "Urine pH Method: Dipstick=6.97",
+          "Specific Gravity Method: Refractometry=1.01",
+          "Urine RBCs Method: Microscopy=0.82",
+          "Pus Cells Method: Microscopy=6.29"
+        ]
+      },
+      {
+        "source_file": "adv_005.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_multitier_footnotes",
+        "extra": [
+          "2-Hour Post-Prandial Glucose Method: Hexokinase=177.3",
+          "Fasting Insulin Method: ECLIA=12.71"
+        ]
+      },
+      {
+        "source_file": "adv_008.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "extra": [
+          "Serum Folate Method: CLIA=23.15",
+          "TIBC Method: Colorimetric=354.7"
+        ]
+      },
+      {
+        "source_file": "adv_010.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_prev_result",
+        "extra": [
+          "Rheumatoid Factor Method: Turbidimetry=11.8"
+        ]
+      },
+      {
+        "source_file": "adv_011.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_multitier_footnotes",
+        "extra": [
+          "Fecal Calprotectin Method: ELISA=59.5"
+        ]
+      },
+      {
+        "source_file": "adv_014.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "extra": [
+          "Urine pH Method: Dipstick=3.29",
+          "Specific Gravity Method: Refractometry=1.01",
+          "Urine RBCs Method: Microscopy=1.26",
+          "Pus Cells Method: Microscopy=0.97"
+        ]
+      },
+      {
+        "source_file": "adv_017.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_multitier_footnotes",
+        "extra": [
+          "A1C Method: HPLC=4.24",
+          "2-Hour Post-Prandial Glucose Method: Hexokinase=73.2",
+          "Fasting Insulin Method: ECLIA=30.63"
+        ]
+      },
+      {
+        "source_file": "adv_020.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "extra": [
+          "Serum Folate Method: CLIA=10.8",
+          "TIBC Method: Colorimetric=380.9"
+        ]
+      },
+      {
+        "source_file": "adv_025.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_metro_grid",
+        "extra": [
+          "PCV Method: Calculated Pulse Height=37.4",
+          "MCV Method: Calculated=91.3",
+          "MCH Method: Calculated=31.1",
+          "Neutrophils (%) Method: Automated Differential=49.2",
+          "Neutrophils (Absolute) Method: Automated Differential=1.53"
+        ]
+      },
+      {
+        "source_file": "adv_026.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "extra": [
+          "Urine pH Method: Dipstick=6.58",
+          "Specific Gravity Method: Refractometry=1.01",
+          "Urine RBCs Method: Microscopy=2.56",
+          "Pus Cells Method: Microscopy=0.44"
+        ]
+      },
+      {
+        "source_file": "adv_029.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_multitier_footnotes",
+        "extra": [
+          "A1C Method: HPLC=4.5",
+          "PPBS Method: Hexokinase=124.6",
+          "Fasting Insulin Method: ECLIA=16.46",
+          "Urine Microalbumin Method: Immunoturbidimetry=37.2"
+        ]
+      },
+      {
+        "source_file": "adv_030.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_bilingual_header",
+        "extra": [
+          "Alkaline Phosphatase Method: PNPP-AMP=58.1",
+          "GGT Method: Enzymatic=26.5",
+          "Total Bilirubin Method: Diazo=0.96"
+        ]
+      },
+      {
+        "source_file": "adv_032.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "extra": [
+          "Serum Folate Method: CLIA=2.82"
+        ]
+      },
+      {
+        "source_file": "adv_035.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_multitier_footnotes",
+        "extra": [
+          "Fecal Calprotectin Method: ELISA=31"
+        ]
+      },
+      {
+        "source_file": "adv_038.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "extra": [
+          "Urine pH Method: Dipstick=7.09",
+          "Specific Gravity Method: Refractometry=1.03",
+          "Urine RBCs Method: Microscopy=0.81",
+          "Pus Cells Method: Microscopy=5.96"
+        ]
+      }
+    ],
+    "value_mismatches": [],
+    "flag_mismatches": [
+      {
+        "source_file": "adv_004.pdf",
+        "input_type": "digital_pdf",
+        "marker": "HDL Cholesterol",
+        "gold_ref": ">= 60",
+        "pred_ref": "Low : <40 (risk factor) High : >=60 (desirable)",
+        "gold_flag": "NORMAL",
+        "pred_flag": "HIGH"
+      },
+      {
+        "source_file": "adv_016.pdf",
+        "input_type": "digital_pdf",
+        "marker": "HDL Cholesterol",
+        "gold_ref": ">= 60",
+        "pred_ref": "Low : <40 (risk factor) High : >=60 (desirable)",
+        "gold_flag": "NORMAL",
+        "pred_flag": "HIGH"
+      },
+      {
+        "source_file": "adv_021.pdf",
+        "input_type": "digital_pdf",
+        "marker": "Prothrombin Time",
+        "gold_ref": "11.0 - 13.5",
+        "pred_ref": null,
+        "gold_flag": "NORMAL",
+        "pred_flag": "UNKNOWN"
+      },
+      {
+        "source_file": "adv_021.pdf",
+        "input_type": "digital_pdf",
+        "marker": "aPTT",
+        "gold_ref": "25 - 35",
+        "pred_ref": null,
+        "gold_flag": "NORMAL",
+        "pred_flag": "UNKNOWN"
+      },
+      {
+        "source_file": "adv_021.pdf",
+        "input_type": "digital_pdf",
+        "marker": "D-Dimer",
+        "gold_ref": "0 - 0.5",
+        "pred_ref": null,
+        "gold_flag": "NORMAL",
+        "pred_flag": "UNKNOWN"
+      },
+      {
+        "source_file": "adv_028.pdf",
+        "input_type": "digital_pdf",
+        "marker": "HDL Cholesterol",
+        "gold_ref": ">= 60",
+        "pred_ref": "Low : <40 (risk factor) High : >=60 (desirable)",
+        "gold_flag": "LOW",
+        "pred_flag": "HIGH"
+      },
+      {
+        "source_file": "adv_036.pdf",
+        "input_type": "digital_pdf",
+        "marker": "Fasting Glucose",
+        "gold_ref": "3.9 - 5.5",
+        "pred_ref": "3.9 - 5.5",
+        "gold_flag": "LOW",
+        "pred_flag": "HIGH"
+      },
+      {
+        "source_file": "adv_040.pdf",
+        "input_type": "digital_pdf",
+        "marker": "HDL Cholesterol",
+        "gold_ref": ">= 60",
+        "pred_ref": "Low : <40 (risk factor) High : >=60 (desirable)",
+        "gold_flag": "NORMAL",
+        "pred_flag": "HIGH"
+      },
+      {
+        "source_file": "adv_052.pdf",
+        "input_type": "digital_pdf",
+        "marker": "HDL Cholesterol",
+        "gold_ref": ">= 60",
+        "pred_ref": "Low : <40 (risk factor) High : >=60 (desirable)",
+        "gold_flag": "NORMAL",
+        "pred_flag": "HIGH"
+      },
+      {
+        "source_file": "adv_063.pdf",
+        "input_type": "digital_pdf",
+        "marker": "TSH",
+        "gold_ref": "0.4 - 4.0",
+        "pred_ref": null,
+        "gold_flag": "LOW",
+        "pred_flag": "UNKNOWN"
+      },
+      {
+        "source_file": "adv_063.pdf",
+        "input_type": "digital_pdf",
+        "marker": "Free T4",
+        "gold_ref": "0.8 - 1.8",
+        "pred_ref": null,
+        "gold_flag": "LOW",
+        "pred_flag": "UNKNOWN"
+      },
+      {
+        "source_file": "adv_063.pdf",
+        "input_type": "digital_pdf",
+        "marker": "Free T3",
+        "gold_ref": "2.3 - 4.2",
+        "pred_ref": null,
+        "gold_flag": "LOW",
+        "pred_flag": "UNKNOWN"
+      },
+      {
+        "source_file": "adv_063.pdf",
+        "input_type": "digital_pdf",
+        "marker": "Total T4",
+        "gold_ref": "5.0 - 12.0",
+        "pred_ref": null,
+        "gold_flag": "NORMAL",
+        "pred_flag": "UNKNOWN"
+      },
+      {
+        "source_file": "adv_063.pdf",
+        "input_type": "digital_pdf",
+        "marker": "Anti-TPO Antibodies",
+        "gold_ref": "< 35",
+        "pred_ref": null,
+        "gold_flag": "HIGH",
+        "pred_flag": "UNKNOWN"
+      },
+      {
+        "source_file": "adv_064.pdf",
+        "input_type": "digital_pdf",
+        "marker": "HDL Cholesterol",
+        "gold_ref": ">= 60",
+        "pred_ref": "Low : <40 (risk factor) High : >=60 (desirable)",
+        "gold_flag": "NORMAL",
+        "pred_flag": "HIGH"
+      }
+    ]
+  }
+}

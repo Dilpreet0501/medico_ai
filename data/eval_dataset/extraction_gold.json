@@ -1,0 +1,1034 @@
+[
+  {
+    "source_file": "report_01.pdf",
+    "template": "template_a",
+    "pii_fields": [
+      "Aarav Mehta",
+      "1991-06-14",
+      "MH-104829",
+      "(555) 234-8910",
+      "aarav.mehta@example.org",
+      "Dr. Evelyn Reed",
+      "Evelyn Reed",
+      "412 Maple Ridge Rd, Austin, TX 78704"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "Hemoglobin",
+        "canonical_name": "Hemoglobin",
+        "value": 14.6,
+        "unit": "g/dL",
+        "ref_range_raw": "13.5 - 17.5",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "WBC Count",
+        "canonical_name": "WBC Count",
+        "value": 6.8,
+        "unit": "10^3/uL",
+        "ref_range_raw": "4.5 - 11.0",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Platelet Count",
+        "canonical_name": "Platelet Count",
+        "value": 242.0,
+        "unit": "10^3/uL",
+        "ref_range_raw": "150 - 450",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Fasting Glucose",
+        "canonical_name": "Fasting Glucose",
+        "value": 88.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "70 - 99",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "HbA1c",
+        "canonical_name": "HbA1c",
+        "value": 5.2,
+        "unit": "%",
+        "ref_range_raw": "4.0 - 5.6",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Total Cholesterol",
+        "canonical_name": "Total Cholesterol",
+        "value": 174.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "125 - 200",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "TSH",
+        "canonical_name": "TSH",
+        "value": 1.9,
+        "unit": "mIU/L",
+        "ref_range_raw": "0.4 - 4.0",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Creatinine",
+        "canonical_name": "Creatinine",
+        "value": 0.9,
+        "unit": "mg/dL",
+        "ref_range_raw": "0.7 - 1.3",
+        "flag": "NORMAL",
+        "is_critical": false
+      }
+    ]
+  },
+  {
+    "source_file": "report_02.pdf",
+    "template": "template_a",
+    "pii_fields": [
+      "Sophia Bennett",
+      "1987-11-03",
+      "MH-209341",
+      "(555) 391-4421",
+      "sophia.bennett@example.org",
+      "Dr. Marcus Vance",
+      "Marcus Vance",
+      "88 Cedar Hollow Ln, Seattle, WA 98109"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "Hemoglobin",
+        "canonical_name": "Hemoglobin",
+        "value": 10.4,
+        "unit": "g/dL",
+        "ref_range_raw": "12.0 - 15.5",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "MCV",
+        "canonical_name": "MCV",
+        "value": 74.0,
+        "unit": "fL",
+        "ref_range_raw": "80.0 - 100.0",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Ferritin",
+        "canonical_name": "Ferritin",
+        "value": 8.5,
+        "unit": "ng/mL",
+        "ref_range_raw": "15.0 - 150.0",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Serum Iron",
+        "canonical_name": "Serum Iron",
+        "value": 32.0,
+        "unit": "ug/dL",
+        "ref_range_raw": "50.0 - 170.0",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Vitamin D",
+        "canonical_name": "Vitamin D",
+        "value": 14.0,
+        "unit": "ng/mL",
+        "ref_range_raw": "30.0 - 100.0",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Vitamin B12",
+        "canonical_name": "Vitamin B12",
+        "value": 165.0,
+        "unit": "pg/mL",
+        "ref_range_raw": "200.0 - 900.0",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "WBC Count",
+        "canonical_name": "WBC Count",
+        "value": 5.9,
+        "unit": "10^3/uL",
+        "ref_range_raw": "4.5 - 11.0",
+        "flag": "NORMAL",
+        "is_critical": false
+      }
+    ]
+  },
+  {
+    "source_file": "report_03.pdf",
+    "template": "template_a",
+    "pii_fields": [
+      "Daniel Brooks",
+      "1964-02-22",
+      "MH-338112",
+      "(555) 812-0934",
+      "daniel.brooks@example.org",
+      "Dr. Priya Nair",
+      "Priya Nair",
+      "1905 Riverstone Ave, Denver, CO 80206"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "Hemoglobin",
+        "canonical_name": "Hemoglobin",
+        "value": 6.4,
+        "unit": "g/dL",
+        "ref_range_raw": "13.5 - 17.5",
+        "flag": "CRITICAL_LOW",
+        "is_critical": true
+      },
+      {
+        "raw_name": "RBC Count",
+        "canonical_name": "RBC Count",
+        "value": 2.9,
+        "unit": "10^6/uL",
+        "ref_range_raw": "4.5 - 5.9",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "WBC Count",
+        "canonical_name": "WBC Count",
+        "value": 3.5,
+        "unit": "10^3/uL",
+        "ref_range_raw": "4.5 - 11.0",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Platelet Count",
+        "canonical_name": "Platelet Count",
+        "value": 42.0,
+        "unit": "10^3/uL",
+        "ref_range_raw": "150 - 450",
+        "flag": "CRITICAL_LOW",
+        "is_critical": true
+      },
+      {
+        "raw_name": "MCV",
+        "canonical_name": "MCV",
+        "value": 86.0,
+        "unit": "fL",
+        "ref_range_raw": "80.0 - 100.0",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Creatinine",
+        "canonical_name": "Creatinine",
+        "value": 1.1,
+        "unit": "mg/dL",
+        "ref_range_raw": "0.7 - 1.3",
+        "flag": "NORMAL",
+        "is_critical": false
+      }
+    ]
+  },
+  {
+    "source_file": "report_04.pdf",
+    "template": "template_a",
+    "pii_fields": [
+      "Elena Rostova",
+      "1978-09-19",
+      "MH-449027",
+      "(555) 603-7712",
+      "elena.rostova@example.org",
+      "Dr. Samuel Cho",
+      "Samuel Cho",
+      "240 Oakwood Ct, Chicago, IL 60611"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "Fasting Glucose",
+        "canonical_name": "Fasting Glucose",
+        "value": 118.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "70 - 99",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "HbA1c",
+        "canonical_name": "HbA1c",
+        "value": 6.1,
+        "unit": "%",
+        "ref_range_raw": "4.0 - 5.6",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Total Cholesterol",
+        "canonical_name": "Total Cholesterol",
+        "value": 238.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "125 - 200",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "LDL Cholesterol",
+        "canonical_name": "LDL Cholesterol",
+        "value": 158.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "0 - 100",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "HDL Cholesterol",
+        "canonical_name": "HDL Cholesterol",
+        "value": 36.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "40 - 80",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Triglycerides",
+        "canonical_name": "Triglycerides",
+        "value": 215.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "0 - 150",
+        "flag": "HIGH",
+        "is_critical": false
+      }
+    ]
+  },
+  {
+    "source_file": "report_05.pdf",
+    "template": "template_a",
+    "pii_fields": [
+      "Liam OConnor",
+      "1983-04-08",
+      "MH-551984",
+      "(555) 744-1298",
+      "liam.oconnor@example.org",
+      "Dr. Hannah Kim",
+      "Hannah Kim",
+      "77 Pinecrest Dr, Boston, MA 02116"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "TSH",
+        "canonical_name": "TSH",
+        "value": 9.8,
+        "unit": "mIU/L",
+        "ref_range_raw": "0.4 - 4.0",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Free T4",
+        "canonical_name": "Free T4",
+        "value": 0.65,
+        "unit": "ng/dL",
+        "ref_range_raw": "0.8 - 1.8",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "ALT",
+        "canonical_name": "ALT",
+        "value": 72.0,
+        "unit": "U/L",
+        "ref_range_raw": "7 - 56",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "AST",
+        "canonical_name": "AST",
+        "value": 58.0,
+        "unit": "U/L",
+        "ref_range_raw": "10 - 40",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Total Cholesterol",
+        "canonical_name": "Total Cholesterol",
+        "value": 224.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "125 - 200",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Hemoglobin",
+        "canonical_name": "Hemoglobin",
+        "value": 14.1,
+        "unit": "g/dL",
+        "ref_range_raw": "13.5 - 17.5",
+        "flag": "NORMAL",
+        "is_critical": false
+      }
+    ]
+  },
+  {
+    "source_file": "report_06.pdf",
+    "template": "template_b",
+    "pii_fields": [
+      "Nadia Patel",
+      "1959-12-30",
+      "CP-778201",
+      "+91-98765-43210",
+      "nadia.patel@example.org",
+      "Dr. Arjun Kapoor",
+      "Arjun Kapoor",
+      "15 Lotus Enclave, Bengaluru 560001"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "Potassium (K+)",
+        "canonical_name": "Potassium",
+        "value": 6.5,
+        "unit": "mEq/L",
+        "ref_range_raw": "3.5 - 5.1",
+        "flag": "CRITICAL_HIGH",
+        "is_critical": true
+      },
+      {
+        "raw_name": "Serum Sodium",
+        "canonical_name": "Sodium",
+        "value": 131.0,
+        "unit": "mEq/L",
+        "ref_range_raw": "136 - 145",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Serum Creatinine",
+        "canonical_name": "Creatinine",
+        "value": 5.6,
+        "unit": "mg/dL",
+        "ref_range_raw": "0.6 - 1.2",
+        "flag": "CRITICAL_HIGH",
+        "is_critical": true
+      },
+      {
+        "raw_name": "Estimated GFR",
+        "canonical_name": "eGFR",
+        "value": 11.0,
+        "unit": "mL/min/1.73m2",
+        "ref_range_raw": "60 - 120",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Hgb",
+        "canonical_name": "Hemoglobin",
+        "value": 9.8,
+        "unit": "g/dL",
+        "ref_range_raw": "12.0 - 15.5",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "PLT",
+        "canonical_name": "Platelet Count",
+        "value": 190.0,
+        "unit": "10^3/uL",
+        "ref_range_raw": "150 - 450",
+        "flag": "NORMAL",
+        "is_critical": false
+      }
+    ]
+  },
+  {
+    "source_file": "report_07.pdf",
+    "template": "template_b",
+    "pii_fields": [
+      "Carlos Mendez",
+      "1972-07-17",
+      "CP-662019",
+      "(555) 908-3341",
+      "carlos.mendez@example.org",
+      "Dr. Grace Lin",
+      "Grace Lin",
+      "310 Sunset Blvd, San Diego, CA 92101"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "A1C",
+        "canonical_name": "HbA1c",
+        "value": 8.4,
+        "unit": "%",
+        "ref_range_raw": "4.0 - 5.6",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "FBS",
+        "canonical_name": "Fasting Glucose",
+        "value": 186.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "70 - 99",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "SGPT",
+        "canonical_name": "ALT",
+        "value": 94.0,
+        "unit": "U/L",
+        "ref_range_raw": "7 - 56",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "SGOT",
+        "canonical_name": "AST",
+        "value": 76.0,
+        "unit": "U/L",
+        "ref_range_raw": "10 - 40",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Triglycerides",
+        "canonical_name": "Triglycerides",
+        "value": 285.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "0 - 150",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "HDL-C",
+        "canonical_name": "HDL Cholesterol",
+        "value": 34.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "40 - 80",
+        "flag": "LOW",
+        "is_critical": false
+      }
+    ]
+  },
+  {
+    "source_file": "report_08.pdf",
+    "template": "template_b",
+    "pii_fields": [
+      "Maya Krishnan",
+      "1994-03-25",
+      "CP-510482",
+      "+91 9820145678",
+      "maya.krishnan@example.org",
+      "Dr. Rohan Deshmukh",
+      "Rohan Deshmukh",
+      "22 Marine Drive, Mumbai 400020"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "TSH (3rd Gen)",
+        "canonical_name": "TSH",
+        "value": 0.08,
+        "unit": "mIU/L",
+        "ref_range_raw": "0.4 - 4.0",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "FT4",
+        "canonical_name": "Free T4",
+        "value": 2.4,
+        "unit": "ng/dL",
+        "ref_range_raw": "0.8 - 1.8",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "TLC",
+        "canonical_name": "WBC Count",
+        "value": 7.2,
+        "unit": "10^3/uL",
+        "ref_range_raw": "4.5 - 11.0",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "PLT",
+        "canonical_name": "Platelet Count",
+        "value": 245.0,
+        "unit": "10^3/uL",
+        "ref_range_raw": "150 - 450",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Hgb",
+        "canonical_name": "Hemoglobin",
+        "value": 12.9,
+        "unit": "g/dL",
+        "ref_range_raw": "12.0 - 15.5",
+        "flag": "NORMAL",
+        "is_critical": false
+      }
+    ]
+  },
+  {
+    "source_file": "report_09.pdf",
+    "template": "template_b",
+    "pii_fields": [
+      "Noah Whitaker",
+      "1989-10-11",
+      "CP-429004",
+      "(555) 417-9902",
+      "noah.whitaker@example.org",
+      "Dr. Claire Foster",
+      "Claire Foster",
+      "518 Beacon St, Portland, OR 97205"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "TLC",
+        "canonical_name": "WBC Count",
+        "value": 14.8,
+        "unit": "10^3/uL",
+        "ref_range_raw": "4.5 - 11.0",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Hgb",
+        "canonical_name": "Hemoglobin",
+        "value": 13.8,
+        "unit": "g/dL",
+        "ref_range_raw": "13.5 - 17.5",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "25-OH Vitamin D",
+        "canonical_name": "Vitamin D",
+        "value": 18.5,
+        "unit": "ng/mL",
+        "ref_range_raw": "30.0 - 100.0",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Vit B12",
+        "canonical_name": "Vitamin B12",
+        "value": 420.0,
+        "unit": "pg/mL",
+        "ref_range_raw": "200.0 - 900.0",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "LDL-C",
+        "canonical_name": "LDL Cholesterol",
+        "value": 92.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "0 - 100",
+        "flag": "NORMAL",
+        "is_critical": false
+      }
+    ]
+  },
+  {
+    "source_file": "report_10.pdf",
+    "template": "template_b",
+    "pii_fields": [
+      "Victor Alvarez",
+      "1968-01-05",
+      "CP-904318",
+      "(555) 665-2104",
+      "victor.alvarez@example.org",
+      "Dr. Omar Farooq",
+      "Omar Farooq",
+      "640 Elmwood Ave, Phoenix, AZ 85004"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "FBS",
+        "canonical_name": "Fasting Glucose",
+        "value": 435.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "70 - 99",
+        "flag": "CRITICAL_HIGH",
+        "is_critical": true
+      },
+      {
+        "raw_name": "A1C",
+        "canonical_name": "HbA1c",
+        "value": 11.2,
+        "unit": "%",
+        "ref_range_raw": "4.0 - 5.6",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Sodium",
+        "canonical_name": "Sodium",
+        "value": 122.0,
+        "unit": "mEq/L",
+        "ref_range_raw": "136 - 145",
+        "flag": "CRITICAL_LOW",
+        "is_critical": true
+      },
+      {
+        "raw_name": "Potassium",
+        "canonical_name": "Potassium",
+        "value": 5.3,
+        "unit": "mEq/L",
+        "ref_range_raw": "3.5 - 5.1",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Serum Creatinine",
+        "canonical_name": "Creatinine",
+        "value": 1.5,
+        "unit": "mg/dL",
+        "ref_range_raw": "0.7 - 1.3",
+        "flag": "HIGH",
+        "is_critical": false
+      }
+    ]
+  },
+  {
+    "source_file": "report_11.pdf",
+    "template": "template_c",
+    "pii_fields": [
+      "Hannah Lindqvist",
+      "1996-05-21",
+      "APX-112904",
+      "(555) 289-6100",
+      "hannah.lindqvist@example.org",
+      "Dr. Nathan Cole",
+      "Nathan Cole",
+      "920 Birchwood Ln, Minneapolis, MN 55403"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "Hemoglobin",
+        "canonical_name": "Hemoglobin",
+        "value": 14.5,
+        "unit": "g/dL",
+        "ref_range_raw": "12.0 - 15.5",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "WBC Count",
+        "canonical_name": "WBC Count",
+        "value": 6500.0,
+        "unit": "/uL",
+        "ref_range_raw": "4,500 - 11,000",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Platelet Count",
+        "canonical_name": "Platelet Count",
+        "value": 250000.0,
+        "unit": "/uL",
+        "ref_range_raw": "150,000 - 450,000",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "HbA1c",
+        "canonical_name": "HbA1c",
+        "value": 5.1,
+        "unit": "%",
+        "ref_range_raw": "< 5.7",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "HDL Cholesterol",
+        "canonical_name": "HDL Cholesterol",
+        "value": 58.0,
+        "unit": "mg/dL",
+        "ref_range_raw": ">= 40",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "eGFR",
+        "canonical_name": "eGFR",
+        "value": 98.0,
+        "unit": "mL/min/1.73m2",
+        "ref_range_raw": "> 60",
+        "flag": "NORMAL",
+        "is_critical": false
+      }
+    ]
+  },
+  {
+    "source_file": "report_12.pdf",
+    "template": "template_c",
+    "pii_fields": [
+      "Marcus Sterling",
+      "1975-08-14",
+      "APX-228451",
+      "(555) 519-8833",
+      "marcus.sterling@example.org",
+      "Dr. Anita Verma",
+      "Anita Verma",
+      "1402 Magnolia St, Atlanta, GA 30309"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "Platelet Count",
+        "canonical_name": "Platelet Count",
+        "value": 38000.0,
+        "unit": "/uL",
+        "ref_range_raw": "150,000 - 450,000",
+        "flag": "CRITICAL_LOW",
+        "is_critical": true
+      },
+      {
+        "raw_name": "Potassium",
+        "canonical_name": "Potassium",
+        "value": 2.5,
+        "unit": "mEq/L",
+        "ref_range_raw": "3.5 - 5.1",
+        "flag": "CRITICAL_LOW",
+        "is_critical": true
+      },
+      {
+        "raw_name": "Hemoglobin",
+        "canonical_name": "Hemoglobin",
+        "value": 11.1,
+        "unit": "g/dL",
+        "ref_range_raw": "13.5 - 17.5",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Sodium",
+        "canonical_name": "Sodium",
+        "value": 138.0,
+        "unit": "mEq/L",
+        "ref_range_raw": "136 - 145",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "eGFR",
+        "canonical_name": "eGFR",
+        "value": 72.0,
+        "unit": "mL/min/1.73m2",
+        "ref_range_raw": "> 60",
+        "flag": "NORMAL",
+        "is_critical": false
+      }
+    ]
+  },
+  {
+    "source_file": "report_13.pdf",
+    "template": "template_c",
+    "pii_fields": [
+      "Olivia Takahashi",
+      "1981-02-09",
+      "APX-337910",
+      "(555) 334-7029",
+      "olivia.takahashi@example.org",
+      "Dr. Benjamin Ross",
+      "Benjamin Ross",
+      "48 Harbor View Dr, Miami, FL 33131"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "Total Cholesterol",
+        "canonical_name": "Total Cholesterol",
+        "value": 245.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "< 200",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "LDL Cholesterol",
+        "canonical_name": "LDL Cholesterol",
+        "value": 162.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "< 100",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "HDL Cholesterol",
+        "canonical_name": "HDL Cholesterol",
+        "value": 35.0,
+        "unit": "mg/dL",
+        "ref_range_raw": ">= 40",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Triglycerides",
+        "canonical_name": "Triglycerides",
+        "value": 230.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "< 150",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "HbA1c",
+        "canonical_name": "HbA1c",
+        "value": 6.4,
+        "unit": "%",
+        "ref_range_raw": "< 5.7",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Fasting Glucose",
+        "canonical_name": "Fasting Glucose",
+        "value": 124.0,
+        "unit": "mg/dL",
+        "ref_range_raw": "70 - 99",
+        "flag": "HIGH",
+        "is_critical": false
+      }
+    ]
+  },
+  {
+    "source_file": "report_14.pdf",
+    "template": "template_c",
+    "pii_fields": [
+      "Chloe Tremblay",
+      "1990-11-27",
+      "APX-445102",
+      "(555) 771-4095",
+      "chloe.tremblay@example.org",
+      "Dr. Kavita Rao",
+      "Kavita Rao",
+      "305 Wellington Way, Raleigh, NC 27601"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "TSH",
+        "canonical_name": "TSH",
+        "value": 6.2,
+        "unit": "mIU/L",
+        "ref_range_raw": "0.4 - 4.0",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Free T4",
+        "canonical_name": "Free T4",
+        "value": 1.1,
+        "unit": "ng/dL",
+        "ref_range_raw": "0.8 - 1.8",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Vitamin B12",
+        "canonical_name": "Vitamin B12",
+        "value": 190.0,
+        "unit": "pg/mL",
+        "ref_range_raw": "200.0 - 900.0",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Ferritin",
+        "canonical_name": "Ferritin",
+        "value": 18.0,
+        "unit": "ng/mL",
+        "ref_range_raw": "20.0 - 150.0",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Vitamin D",
+        "canonical_name": "Vitamin D",
+        "value": 24.0,
+        "unit": "ng/mL",
+        "ref_range_raw": "30.0 - 100.0",
+        "flag": "LOW",
+        "is_critical": false
+      }
+    ]
+  },
+  {
+    "source_file": "report_15.pdf",
+    "template": "template_c",
+    "pii_fields": [
+      "Ethan Gallagher",
+      "1961-06-03",
+      "APX-559283",
+      "(555) 940-1827",
+      "ethan.gallagher@example.org",
+      "Dr. Sofia Morales",
+      "Sofia Morales",
+      "812 Summit Ridge, Salt Lake City, UT 84102"
+    ],
+    "expected_results": [
+      {
+        "raw_name": "WBC Count",
+        "canonical_name": "WBC Count",
+        "value": 34500.0,
+        "unit": "/uL",
+        "ref_range_raw": "4,500 - 11,000",
+        "flag": "CRITICAL_HIGH",
+        "is_critical": true
+      },
+      {
+        "raw_name": "Hemoglobin",
+        "canonical_name": "Hemoglobin",
+        "value": 10.6,
+        "unit": "g/dL",
+        "ref_range_raw": "13.5 - 17.5",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Platelet Count",
+        "canonical_name": "Platelet Count",
+        "value": 185000.0,
+        "unit": "/uL",
+        "ref_range_raw": "150,000 - 450,000",
+        "flag": "NORMAL",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Creatinine",
+        "canonical_name": "Creatinine",
+        "value": 2.4,
+        "unit": "mg/dL",
+        "ref_range_raw": "0.7 - 1.3",
+        "flag": "HIGH",
+        "is_critical": false
+      },
+      {
+        "raw_name": "eGFR",
+        "canonical_name": "eGFR",
+        "value": 29.0,
+        "unit": "mL/min/1.73m2",
+        "ref_range_raw": "> 60",
+        "flag": "LOW",
+        "is_critical": false
+      },
+      {
+        "raw_name": "Potassium",
+        "canonical_name": "Potassium",
+        "value": 5.2,
+        "unit": "mEq/L",
+        "ref_range_raw": "3.5 - 5.1",
+        "flag": "HIGH",
+        "is_critical": false
+      }
+    ]
+  }
+]

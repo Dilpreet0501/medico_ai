@@ -1,0 +1,498 @@
+[
+  {
+    "query_id": "q_01",
+    "category": "acronym_alias",
+    "query": "SGPT elevated liver enzyme test result",
+    "expected_doc_ids": [
+      "alt-blood-test"
+    ]
+  },
+  {
+    "query_id": "q_02",
+    "category": "acronym_alias",
+    "query": "What does high A1C mean on a blood test?",
+    "expected_doc_ids": [
+      "hemoglobin-a1c-hba1c-test"
+    ]
+  },
+  {
+    "query_id": "q_03",
+    "category": "acronym_alias",
+    "query": "25-OH vitamin D low level explanation",
+    "expected_doc_ids": [
+      "vitamin-d-test"
+    ]
+  },
+  {
+    "query_id": "q_04",
+    "category": "acronym_alias",
+    "query": "FT4 free thyroxine blood test high",
+    "expected_doc_ids": [
+      "thyroxine-t4-test"
+    ]
+  },
+  {
+    "query_id": "q_05",
+    "category": "acronym_alias",
+    "query": "What is BUN blood urea nitrogen test?",
+    "expected_doc_ids": [
+      "bun-blood-urea-nitrogen"
+    ]
+  },
+  {
+    "query_id": "q_06",
+    "category": "acronym_alias",
+    "query": "High CRP inflammation blood marker",
+    "expected_doc_ids": [
+      "c-reactive-protein-crp-test"
+    ]
+  },
+  {
+    "query_id": "q_07",
+    "category": "acronym_alias",
+    "query": "Elevated ESR sedimentation rate meaning",
+    "expected_doc_ids": [
+      "erythrocyte-sedimentation-rate-esr"
+    ]
+  },
+  {
+    "query_id": "q_08",
+    "category": "acronym_alias",
+    "query": "What does low MCV mean in a CBC?",
+    "expected_doc_ids": [
+      "mcv-mean-corpuscular-volume"
+    ]
+  },
+  {
+    "query_id": "q_09",
+    "category": "acronym_alias",
+    "query": "High GGT gamma glutamyl transferase enzyme",
+    "expected_doc_ids": [
+      "gamma-glutamyl-transferase-ggt-test"
+    ]
+  },
+  {
+    "query_id": "q_10",
+    "category": "acronym_alias",
+    "query": "PT INR blood clotting time test",
+    "expected_doc_ids": [
+      "prothrombin-time-test-and-inr-ptinr"
+    ]
+  },
+  {
+    "query_id": "q_11",
+    "category": "acronym_alias",
+    "query": "TIBC total iron binding capacity test",
+    "expected_doc_ids": [
+      "iron-tests"
+    ]
+  },
+  {
+    "query_id": "q_12",
+    "category": "acronym_alias",
+    "query": "Low eGFR kidney filtration rate result",
+    "expected_doc_ids": [
+      "estimated-glomerular-filtration-rate-egfr-and-gfr-tests"
+    ]
+  },
+  {
+    "query_id": "q_13",
+    "category": "patient_language",
+    "query": "test that checks average blood sugar over the past three months",
+    "expected_doc_ids": [
+      "hemoglobin-a1c-hba1c-test"
+    ]
+  },
+  {
+    "query_id": "q_14",
+    "category": "patient_language",
+    "query": "protein that stores iron inside your body cells",
+    "expected_doc_ids": [
+      "ferritin-blood-test"
+    ]
+  },
+  {
+    "query_id": "q_15",
+    "category": "patient_language",
+    "query": "good and bad cholesterol fats in the bloodstream",
+    "expected_doc_ids": [
+      "cholesterol-levels"
+    ]
+  },
+  {
+    "query_id": "q_16",
+    "category": "patient_language",
+    "query": "tiny blood cell fragments that help blood clot and stop bleeding",
+    "expected_doc_ids": [
+      "platelet-tests"
+    ]
+  },
+  {
+    "query_id": "q_17",
+    "category": "patient_language",
+    "query": "blood test panel measuring sodium potassium chloride and bicarbonate balance",
+    "expected_doc_ids": [
+      "electrolyte-panel"
+    ]
+  },
+  {
+    "query_id": "q_18",
+    "category": "patient_language",
+    "query": "blood test to check if a heart attack damaged heart muscle",
+    "expected_doc_ids": [
+      "troponin-test"
+    ]
+  },
+  {
+    "query_id": "q_19",
+    "category": "patient_language",
+    "query": "hormone made by pituitary gland that controls the thyroid",
+    "expected_doc_ids": [
+      "tsh-thyroid-stimulating-hormone-test"
+    ]
+  },
+  {
+    "query_id": "q_20",
+    "category": "patient_language",
+    "query": "waste product filtered by kidneys from normal muscle breakdown",
+    "expected_doc_ids": [
+      "creatinine-test"
+    ]
+  },
+  {
+    "query_id": "q_21",
+    "category": "patient_language",
+    "query": "vitamin needed for healthy nerves and making red blood cells",
+    "expected_doc_ids": [
+      "vitamin-b-test"
+    ]
+  },
+  {
+    "query_id": "q_22",
+    "category": "patient_language",
+    "query": "blood test checking for dangerous blood clots like DVT or PE",
+    "expected_doc_ids": [
+      "d-dimer-test"
+    ]
+  },
+  {
+    "query_id": "q_23",
+    "category": "patient_language",
+    "query": "panel of blood tests used to check overall liver health and damage",
+    "expected_doc_ids": [
+      "liver-function-tests"
+    ]
+  },
+  {
+    "query_id": "q_24",
+    "category": "patient_language",
+    "query": "urine test checking nitrites or protein for urinary tract infection or kidney disease",
+    "expected_doc_ids": [
+      "nitrites-in-urine",
+      "protein-in-urine"
+    ]
+  },
+  {
+    "query_id": "q_25",
+    "category": "abnormal_interpretation",
+    "query": "What does a critically high Potassium level mean?",
+    "expected_doc_ids": [
+      "potassium-blood-test"
+    ]
+  },
+  {
+    "query_id": "q_26",
+    "category": "abnormal_interpretation",
+    "query": "Why would Hemoglobin be low on a blood report?",
+    "expected_doc_ids": [
+      "hemoglobin-test"
+    ]
+  },
+  {
+    "query_id": "q_27",
+    "category": "abnormal_interpretation",
+    "query": "What causes high Triglycerides on a lipid test?",
+    "expected_doc_ids": [
+      "triglycerides-test"
+    ]
+  },
+  {
+    "query_id": "q_28",
+    "category": "abnormal_interpretation",
+    "query": "What does low Ferritin mean for iron stores?",
+    "expected_doc_ids": [
+      "ferritin-blood-test"
+    ]
+  },
+  {
+    "query_id": "q_29",
+    "category": "abnormal_interpretation",
+    "query": "High Creatinine meaning for kidney function",
+    "expected_doc_ids": [
+      "creatinine-test"
+    ]
+  },
+  {
+    "query_id": "q_30",
+    "category": "abnormal_interpretation",
+    "query": "What does low Sodium hyponatremia indicate?",
+    "expected_doc_ids": [
+      "sodium-blood-test"
+    ]
+  },
+  {
+    "query_id": "q_31",
+    "category": "abnormal_interpretation",
+    "query": "High Fasting Blood Glucose diabetes meaning",
+    "expected_doc_ids": [
+      "blood-glucose-test"
+    ]
+  },
+  {
+    "query_id": "q_32",
+    "category": "abnormal_interpretation",
+    "query": "What does high Bilirubin jaundice mean?",
+    "expected_doc_ids": [
+      "bilirubin-blood-test"
+    ]
+  },
+  {
+    "query_id": "q_33",
+    "category": "abnormal_interpretation",
+    "query": "Low Platelet Count bleeding risk explanation",
+    "expected_doc_ids": [
+      "platelet-tests"
+    ]
+  },
+  {
+    "query_id": "q_34",
+    "category": "abnormal_interpretation",
+    "query": "High White Blood Cell count infection meaning",
+    "expected_doc_ids": [
+      "white-blood-count-wbc"
+    ]
+  },
+  {
+    "query_id": "q_35",
+    "category": "abnormal_interpretation",
+    "query": "Low Vitamin D bone health deficiency meaning",
+    "expected_doc_ids": [
+      "vitamin-d-test"
+    ]
+  },
+  {
+    "query_id": "q_36",
+    "category": "abnormal_interpretation",
+    "query": "High Uric Acid gout kidney stone meaning",
+    "expected_doc_ids": [
+      "uric-acid-test"
+    ]
+  },
+  {
+    "query_id": "q_37",
+    "category": "confusable_lookalikes",
+    "query": "AST versus ALT liver enzyme blood tests",
+    "expected_doc_ids": [
+      "ast-test",
+      "alt-blood-test"
+    ]
+  },
+  {
+    "query_id": "q_38",
+    "category": "confusable_lookalikes",
+    "query": "Thyroxine T4 test compared with Triiodothyronine T3",
+    "expected_doc_ids": [
+      "thyroxine-t4-test",
+      "triiodothyronine-t3-tests"
+    ]
+  },
+  {
+    "query_id": "q_39",
+    "category": "confusable_lookalikes",
+    "query": "Iron blood tests versus Ferritin stored iron test",
+    "expected_doc_ids": [
+      "iron-tests",
+      "ferritin-blood-test"
+    ]
+  },
+  {
+    "query_id": "q_40",
+    "category": "confusable_lookalikes",
+    "query": "Potassium versus Sodium blood electrolyte test",
+    "expected_doc_ids": [
+      "potassium-blood-test",
+      "sodium-blood-test"
+    ]
+  },
+  {
+    "query_id": "q_41",
+    "category": "confusable_lookalikes",
+    "query": "Cholesterol levels compared with Triglycerides test",
+    "expected_doc_ids": [
+      "cholesterol-levels",
+      "triglycerides-test"
+    ]
+  },
+  {
+    "query_id": "q_42",
+    "category": "confusable_lookalikes",
+    "query": "Vitamin B12 test versus Folate folic acid test",
+    "expected_doc_ids": [
+      "vitamin-b-test"
+    ]
+  },
+  {
+    "query_id": "q_43",
+    "category": "confusable_lookalikes",
+    "query": "Creatinine test versus BUN blood urea nitrogen kidney test",
+    "expected_doc_ids": [
+      "creatinine-test",
+      "bun-blood-urea-nitrogen"
+    ]
+  },
+  {
+    "query_id": "q_44",
+    "category": "confusable_lookalikes",
+    "query": "Red blood cell RBC count versus White blood cell WBC count",
+    "expected_doc_ids": [
+      "red-blood-cell-rbc-count",
+      "white-blood-count-wbc"
+    ]
+  },
+  {
+    "query_id": "q_45",
+    "category": "confusable_lookalikes",
+    "query": "Calcium blood test versus Magnesium blood test",
+    "expected_doc_ids": [
+      "calcium-blood-test",
+      "magnesium-blood-test"
+    ]
+  },
+  {
+    "query_id": "q_46",
+    "category": "confusable_lookalikes",
+    "query": "Lipase versus Amylase pancreas enzyme blood test",
+    "expected_doc_ids": [
+      "lipase-tests",
+      "amylase-test"
+    ]
+  },
+  {
+    "query_id": "q_47",
+    "category": "confusable_lookalikes",
+    "query": "Albumin blood test versus Total Protein test",
+    "expected_doc_ids": [
+      "albumin-blood-test",
+      "total-protein-and-albumin-globulin-a-g-ratio"
+    ]
+  },
+  {
+    "query_id": "q_48",
+    "category": "confusable_lookalikes",
+    "query": "D-Dimer blood test versus Prothrombin Time PT INR test",
+    "expected_doc_ids": [
+      "d-dimer-test",
+      "prothrombin-time-test-and-inr-ptinr"
+    ]
+  },
+  {
+    "query_id": "q_49",
+    "category": "noisy_typos_vague",
+    "query": "my hemoglobn and irn stores are very low feel tired",
+    "expected_doc_ids": [
+      "hemoglobin-test",
+      "ferritin-blood-test",
+      "iron-tests"
+    ]
+  },
+  {
+    "query_id": "q_50",
+    "category": "noisy_typos_vague",
+    "query": "colesterol and triglcerides high heart risk",
+    "expected_doc_ids": [
+      "cholesterol-levels",
+      "triglycerides-test"
+    ]
+  },
+  {
+    "query_id": "q_51",
+    "category": "noisy_typos_vague",
+    "query": "throid tsh hormone hi fatigue weight gain",
+    "expected_doc_ids": [
+      "tsh-thyroid-stimulating-hormone-test"
+    ]
+  },
+  {
+    "query_id": "q_52",
+    "category": "noisy_typos_vague",
+    "query": "potasium level criticaly high heart palpitations",
+    "expected_doc_ids": [
+      "potassium-blood-test"
+    ]
+  },
+  {
+    "query_id": "q_53",
+    "category": "noisy_typos_vague",
+    "query": "creatinin high kidney filtering poorly",
+    "expected_doc_ids": [
+      "creatinine-test"
+    ]
+  },
+  {
+    "query_id": "q_54",
+    "category": "noisy_typos_vague",
+    "query": "diabeties 3 month sugar test hba1c",
+    "expected_doc_ids": [
+      "hemoglobin-a1c-hba1c-test"
+    ]
+  },
+  {
+    "query_id": "q_55",
+    "category": "noisy_typos_vague",
+    "query": "vitmin d deficency bone pain",
+    "expected_doc_ids": [
+      "vitamin-d-test"
+    ]
+  },
+  {
+    "query_id": "q_56",
+    "category": "noisy_typos_vague",
+    "query": "platlets count too low bruising easily",
+    "expected_doc_ids": [
+      "platelet-tests"
+    ]
+  },
+  {
+    "query_id": "q_57",
+    "category": "noisy_typos_vague",
+    "query": "yellow eyes and skin high billirubin liver",
+    "expected_doc_ids": [
+      "bilirubin-blood-test"
+    ]
+  },
+  {
+    "query_id": "q_58",
+    "category": "noisy_typos_vague",
+    "query": "blood test for pancreass inflammation severe belly pain",
+    "expected_doc_ids": [
+      "lipase-tests",
+      "amylase-test"
+    ]
+  },
+  {
+    "query_id": "q_59",
+    "category": "noisy_typos_vague",
+    "query": "gout joint pain big toe uric acid hi",
+    "expected_doc_ids": [
+      "uric-acid-test"
+    ]
+  },
+  {
+    "query_id": "q_60",
+    "category": "noisy_typos_vague",
+    "query": "pee test checking uti bacteria infection nitrites",
+    "expected_doc_ids": [
+      "nitrites-in-urine"
+    ]
+  }
+]

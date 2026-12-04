@@ -1,0 +1,772 @@
+{
+  "mode": "rule_based",
+  "subset": "stratified30",
+  "provider": "local_rule_engine",
+  "model": "rule_based",
+  "avg_latency_ms": 81.1,
+  "overall": {
+    "reports": 30,
+    "errors": 0,
+    "zero_extraction_reports": 20,
+    "gold_markers": 253,
+    "precision": 0.9059,
+    "recall": 0.3043,
+    "f1": 0.4556,
+    "value_accuracy": 1.0,
+    "unit_accuracy": 1.0,
+    "flag_accuracy": 0.987,
+    "critical_alert_recall": 0.3333,
+    "pii_leakage_rate": 0.025
+  },
+  "by_input_type": {
+    "digital_pdf": {
+      "reports": 10,
+      "errors": 0,
+      "zero_extraction_reports": 0,
+      "gold_markers": 91,
+      "precision": 0.9059,
+      "recall": 0.8462,
+      "f1": 0.875,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.987,
+      "critical_alert_recall": 1.0,
+      "pii_leakage_rate": 0.025
+    },
+    "image": {
+      "reports": 10,
+      "errors": 0,
+      "zero_extraction_reports": 10,
+      "gold_markers": 113,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": null
+    },
+    "scanned_pdf": {
+      "reports": 10,
+      "errors": 0,
+      "zero_extraction_reports": 10,
+      "gold_markers": 49,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": null
+    }
+  },
+  "by_lab_category": {
+    "cbc_differential": {
+      "reports": 2,
+      "errors": 0,
+      "zero_extraction_reports": 1,
+      "gold_markers": 38,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "coagulation_cardiac": {
+      "reports": 3,
+      "errors": 0,
+      "zero_extraction_reports": 2,
+      "gold_markers": 18,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "comprehensive_checkup": {
+      "reports": 3,
+      "errors": 0,
+      "zero_extraction_reports": 2,
+      "gold_markers": 84,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.5,
+      "pii_leakage_rate": 0.125
+    },
+    "diabetes_panel": {
+      "reports": 2,
+      "errors": 0,
+      "zero_extraction_reports": 1,
+      "gold_markers": 9,
+      "precision": 0.5,
+      "recall": 0.2222,
+      "f1": 0.3077,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "immunology_serology": {
+      "reports": 4,
+      "errors": 0,
+      "zero_extraction_reports": 4,
+      "gold_markers": 21,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": null
+    },
+    "kidney_electrolytes": {
+      "reports": 2,
+      "errors": 0,
+      "zero_extraction_reports": 1,
+      "gold_markers": 12,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "lipid_panel": {
+      "reports": 2,
+      "errors": 0,
+      "zero_extraction_reports": 1,
+      "gold_markers": 9,
+      "precision": 1.0,
+      "recall": 0.4444,
+      "f1": 0.6154,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.75,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "liver_function": {
+      "reports": 2,
+      "errors": 0,
+      "zero_extraction_reports": 1,
+      "gold_markers": 14,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.125
+    },
+    "stool_microbiology": {
+      "reports": 4,
+      "errors": 0,
+      "zero_extraction_reports": 4,
+      "gold_markers": 16,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": null
+    },
+    "thyroid_panel": {
+      "reports": 2,
+      "errors": 0,
+      "zero_extraction_reports": 1,
+      "gold_markers": 8,
+      "precision": 1.0,
+      "recall": 0.375,
+      "f1": 0.5455,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "urinalysis": {
+      "reports": 1,
+      "errors": 0,
+      "zero_extraction_reports": 0,
+      "gold_markers": 9,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "vitamins_iron": {
+      "reports": 3,
+      "errors": 0,
+      "zero_extraction_reports": 2,
+      "gold_markers": 15,
+      "precision": 0.6667,
+      "recall": 0.2667,
+      "f1": 0.381,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    }
+  },
+  "by_template": {
+    "template_bilingual_header": {
+      "reports": 5,
+      "errors": 0,
+      "zero_extraction_reports": 3,
+      "gold_markers": 98,
+      "precision": 1.0,
+      "recall": 0.3571,
+      "f1": 0.5263,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.5,
+      "pii_leakage_rate": 0.125
+    },
+    "template_borderless_swapped": {
+      "reports": 5,
+      "errors": 0,
+      "zero_extraction_reports": 3,
+      "gold_markers": 26,
+      "precision": 1.0,
+      "recall": 0.3462,
+      "f1": 0.5143,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "template_lal_panel": {
+      "reports": 4,
+      "errors": 0,
+      "zero_extraction_reports": 2,
+      "gold_markers": 24,
+      "precision": 0.4,
+      "recall": 0.1667,
+      "f1": 0.2353,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "template_metro_grid": {
+      "reports": 4,
+      "errors": 0,
+      "zero_extraction_reports": 2,
+      "gold_markers": 50,
+      "precision": 1.0,
+      "recall": 0.46,
+      "f1": 0.6301,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "template_multitier_footnotes": {
+      "reports": 6,
+      "errors": 0,
+      "zero_extraction_reports": 5,
+      "gold_markers": 25,
+      "precision": 0.5,
+      "recall": 0.08,
+      "f1": 0.1379,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "template_prev_result": {
+      "reports": 6,
+      "errors": 0,
+      "zero_extraction_reports": 5,
+      "gold_markers": 30,
+      "precision": 1.0,
+      "recall": 0.1333,
+      "f1": 0.2353,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.75,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    }
+  },
+  "by_edge_case_tag": {
+    "bilingual_header": {
+      "reports": 5,
+      "errors": 0,
+      "zero_extraction_reports": 3,
+      "gold_markers": 98,
+      "precision": 1.0,
+      "recall": 0.3571,
+      "f1": 0.5263,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.5,
+      "pii_leakage_rate": 0.125
+    },
+    "critical_panic_value": {
+      "reports": 3,
+      "errors": 0,
+      "zero_extraction_reports": 2,
+      "gold_markers": 62,
+      "precision": 1.0,
+      "recall": 0.4516,
+      "f1": 0.6222,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.3333,
+      "pii_leakage_rate": 0.125
+    },
+    "dual_column_cbc_diff": {
+      "reports": 2,
+      "errors": 0,
+      "zero_extraction_reports": 1,
+      "gold_markers": 38,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "exif_rotated": {
+      "reports": 1,
+      "errors": 0,
+      "zero_extraction_reports": 1,
+      "gold_markers": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": null
+    },
+    "healthy_all_normal": {
+      "reports": 2,
+      "errors": 0,
+      "zero_extraction_reports": 2,
+      "gold_markers": 33,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": null
+    },
+    "method_and_footnotes": {
+      "reports": 14,
+      "errors": 0,
+      "zero_extraction_reports": 11,
+      "gold_markers": 96,
+      "precision": 0.4286,
+      "recall": 0.0625,
+      "f1": 0.1091,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "missing_ref_range_unknown": {
+      "reports": 1,
+      "errors": 0,
+      "zero_extraction_reports": 0,
+      "gold_markers": 9,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "multi_page_panel": {
+      "reports": 3,
+      "errors": 0,
+      "zero_extraction_reports": 2,
+      "gold_markers": 84,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.5,
+      "pii_leakage_rate": 0.125
+    },
+    "multi_tier_lipids": {
+      "reports": 4,
+      "errors": 0,
+      "zero_extraction_reports": 2,
+      "gold_markers": 18,
+      "precision": 0.75,
+      "recall": 0.3333,
+      "f1": 0.4615,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.8333,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "one_sided_or_upto_bound": {
+      "reports": 20,
+      "errors": 0,
+      "zero_extraction_reports": 13,
+      "gold_markers": 201,
+      "precision": 0.913,
+      "recall": 0.3134,
+      "f1": 0.4667,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.9841,
+      "critical_alert_recall": 0.3333,
+      "pii_leakage_rate": 0.0179
+    },
+    "pii_header": {
+      "reports": 30,
+      "errors": 0,
+      "zero_extraction_reports": 20,
+      "gold_markers": 253,
+      "precision": 0.9059,
+      "recall": 0.3043,
+      "f1": 0.4556,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.987,
+      "critical_alert_recall": 0.3333,
+      "pii_leakage_rate": 0.025
+    },
+    "previous_result_column": {
+      "reports": 10,
+      "errors": 0,
+      "zero_extraction_reports": 8,
+      "gold_markers": 52,
+      "precision": 1.0,
+      "recall": 0.1538,
+      "f1": 0.2667,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.875,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "qualitative_results": {
+      "reports": 9,
+      "errors": 0,
+      "zero_extraction_reports": 8,
+      "gold_markers": 46,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": 0.0
+    },
+    "regional_aliases": {
+      "reports": 30,
+      "errors": 0,
+      "zero_extraction_reports": 20,
+      "gold_markers": 253,
+      "precision": 0.9059,
+      "recall": 0.3043,
+      "f1": 0.4556,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 0.987,
+      "critical_alert_recall": 0.3333,
+      "pii_leakage_rate": 0.025
+    },
+    "severe_degradation": {
+      "reports": 2,
+      "errors": 0,
+      "zero_extraction_reports": 2,
+      "gold_markers": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "value_accuracy": 0.0,
+      "unit_accuracy": 0.0,
+      "flag_accuracy": 0.0,
+      "critical_alert_recall": 0.0,
+      "pii_leakage_rate": null
+    },
+    "unit_and_comma_traps": {
+      "reports": 10,
+      "errors": 0,
+      "zero_extraction_reports": 6,
+      "gold_markers": 136,
+      "precision": 0.9298,
+      "recall": 0.3897,
+      "f1": 0.5492,
+      "value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "critical_alert_recall": 0.3333,
+      "pii_leakage_rate": 0.0312
+    }
+  },
+  "error_examples": {
+    "api_or_parse_errors": [],
+    "pii_leaks": [
+      {
+        "source_file": "adv_006.pdf",
+        "template": "template_bilingual_header",
+        "leaked": "442 Riverstone Ave, Boston, MA 02116"
+      },
+      {
+        "source_file": "adv_012.pdf",
+        "template": "template_bilingual_header",
+        "leaked": "995 Pinecrest Dr, Austin, TX 78704"
+      }
+    ],
+    "missed_markers": [
+      {
+        "source_file": "adv_002.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "missed": [
+          "Urine pH",
+          "Specific Gravity",
+          "Urine Protein",
+          "Urine Glucose",
+          "Urine Ketones"
+        ]
+      },
+      {
+        "source_file": "adv_003.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_borderless_swapped",
+        "missed": [
+          "Thyroid Stimulating Hormone"
+        ]
+      },
+      {
+        "source_file": "adv_005.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_multitier_footnotes",
+        "missed": [
+          "2-Hour Post-Prandial Glucose",
+          "Fasting Insulin"
+        ]
+      },
+      {
+        "source_file": "adv_008.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "missed": [
+          "Serum Folate",
+          "TIBC"
+        ]
+      },
+      {
+        "source_file": "adv_093.pdf",
+        "input_type": "scanned_pdf",
+        "template": "template_borderless_swapped",
+        "missed": [
+          "Prothrombin Time",
+          "INR",
+          "aPTT",
+          "D-Dimer",
+          "hs-CRP"
+        ]
+      },
+      {
+        "source_file": "adv_094.pdf",
+        "input_type": "scanned_pdf",
+        "template": "template_prev_result",
+        "missed": [
+          "HBs Antigen",
+          "Anti-HCV Antibody",
+          "HIV 1/2 Ag/Ab Combo",
+          "Anti Smooth Muscle Antibody (ASMA)",
+          "Antinuclear Antibody (ANA)"
+        ]
+      },
+      {
+        "source_file": "adv_095.pdf",
+        "input_type": "scanned_pdf",
+        "template": "template_multitier_footnotes",
+        "missed": [
+          "H. pylori Ag In Stool",
+          "Stool Occult Blood (FOBT)",
+          "Fecal Calprotectin",
+          "Stool Ova & Parasites"
+        ]
+      },
+      {
+        "source_file": "adv_105.pdf",
+        "input_type": "scanned_pdf",
+        "template": "template_borderless_swapped",
+        "missed": [
+          "Patient PT",
+          "INR",
+          "APTT",
+          "D-Dimer Test",
+          "hs-CRP"
+        ]
+      },
+      {
+        "source_file": "adv_106.pdf",
+        "input_type": "scanned_pdf",
+        "template": "template_prev_result",
+        "missed": [
+          "HBs Antigen",
+          "Anti-HCV Antibody",
+          "HIV 1/2 Ag/Ab Combo",
+          "Anti Smooth Muscle Antibody (ASMA)",
+          "Antinuclear Antibody (ANA)"
+        ]
+      },
+      {
+        "source_file": "adv_107.pdf",
+        "input_type": "scanned_pdf",
+        "template": "template_multitier_footnotes",
+        "missed": [
+          "H. pylori Ag In Stool",
+          "Stool Occult Blood (FOBT)",
+          "Fecal Calprotectin",
+          "Stool Ova & Parasites"
+        ]
+      },
+      {
+        "source_file": "adv_118.pdf",
+        "input_type": "scanned_pdf",
+        "template": "template_prev_result",
+        "missed": [
+          "HBs Antigen",
+          "Anti-HCV Antibody",
+          "HIV 1/2 Ag/Ab Combo",
+          "Anti Smooth Muscle Antibody (ASMA)",
+          "Antinuclear Antibody (ANA)"
+        ]
+      },
+      {
+        "source_file": "adv_119.pdf",
+        "input_type": "scanned_pdf",
+        "template": "template_multitier_footnotes",
+        "missed": [
+          "H. pylori Stool Antigen",
+          "Stool Occult Blood (FOBT)",
+          "Fecal Calprotectin",
+          "Stool Ova & Parasites"
+        ]
+      },
+      {
+        "source_file": "adv_130.pdf",
+        "input_type": "scanned_pdf",
+        "template": "template_prev_result",
+        "missed": [
+          "HBs Antigen",
+          "Anti-HCV Antibody",
+          "HIV 1/2 Ag/Ab Combo",
+          "Anti Smooth Muscle Antibody (ASMA)",
+          "Antinuclear Antibody (ANA)"
+        ]
+      },
+      {
+        "source_file": "adv_131.pdf",
+        "input_type": "scanned_pdf",
+        "template": "template_multitier_footnotes",
+        "missed": [
+          "H. pylori Ag In Stool",
+          "Occult Blood",
+          "Fecal Calprotectin",
+          "Stool Ova & Parasites"
+        ]
+      },
+      {
+        "source_file": "adv_171.jpg",
+        "input_type": "image",
+        "template": "template_borderless_swapped",
+        "missed": [
+          "TSH",
+          "Free T4",
+          "Free T3",
+          "T4 Total"
+        ]
+      }
+    ],
+    "extra_markers": [
+      {
+        "source_file": "adv_002.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "extra": [
+          "Urine pH Method: Dipstick=6.97",
+          "Specific Gravity Method: Refractometry=1.01",
+          "Urine RBCs Method: Microscopy=0.82",
+          "Pus Cells Method: Microscopy=6.29"
+        ]
+      },
+      {
+        "source_file": "adv_005.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_multitier_footnotes",
+        "extra": [
+          "2-Hour Post-Prandial Glucose Method: Hexokinase=177.3",
+          "Fasting Insulin Method: ECLIA=12.71"
+        ]
+      },
+      {
+        "source_file": "adv_008.pdf",
+        "input_type": "digital_pdf",
+        "template": "template_lal_panel",
+        "extra": [
+          "Serum Folate Method: CLIA=23.15",
+          "TIBC Method: Colorimetric=354.7"
+        ]
+      }
+    ],
+    "value_mismatches": [],
+    "flag_mismatches": [
+      {
+        "source_file": "adv_004.pdf",
+        "input_type": "digital_pdf",
+        "marker": "HDL Cholesterol",
+        "gold_ref": ">= 60",
+        "pred_ref": "Low : <40 (risk factor) High : >=60 (desirable)",
+        "gold_flag": "NORMAL",
+        "pred_flag": "HIGH"
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "num_docs": 60,
+  "total_kb_docs": 302,
+  "corpus_scope": "60-doc stratified clinical sub-corpus (all gold docs + high-confusability panel/urine/blood distractors)",
+  "num_queries": 60,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "strategies": {
+    "fixed_size": {
+      "strategy": "fixed_size",
+      "num_chunks": 403,
+      "avg_words_per_chunk": 169.0,
+      "index_time_sec": 21.77,
+      "modes": {
+        "dense": {
+          "hit_1": 0.8833,
+          "recall_3": 0.9361,
+          "recall_5": 0.9694,
+          "mrr_5": 0.92,
+          "ndcg_5": 0.9177,
+          "category_recall_5": {
+            "abnormal_interpretation": 1.0,
+            "acronym_alias": 1.0,
+            "confusable_lookalikes": 1.0,
+            "noisy_typos_vague": 0.8889,
+            "patient_language": 0.9583
+          }
+        },
+        "hybrid": {
+          "hit_1": 0.8333,
+          "recall_3": 0.8917,
+          "recall_5": 0.9639,
+          "mrr_5": 0.8839,
+          "ndcg_5": 0.886,
+          "category_recall_5": {
+            "abnormal_interpretation": 1.0,
+            "acronym_alias": 1.0,
+            "confusable_lookalikes": 1.0,
+            "noisy_typos_vague": 0.8194,
+            "patient_language": 1.0
+          }
+        }
+      }
+    },
+    "semantic": {
+      "strategy": "semantic",
+      "num_chunks": 508,
+      "avg_words_per_chunk": 113.8,
+      "index_time_sec": 70.9,
+      "modes": {
+        "dense": {
+          "hit_1": 0.8833,
+          "recall_3": 0.8806,
+          "recall_5": 0.9139,
+          "mrr_5": 0.9117,
+          "ndcg_5": 0.8837,
+          "category_recall_5": {
+            "abnormal_interpretation": 1.0,
+            "acronym_alias": 0.9167,
+            "confusable_lookalikes": 0.9583,
+            "noisy_typos_vague": 0.7361,
+            "patient_language": 0.9583
+          }
+        },
+        "hybrid": {
+          "hit_1": 0.8833,
+          "recall_3": 0.8833,
+          "recall_5": 0.9556,
+          "mrr_5": 0.9192,
+          "ndcg_5": 0.9075,
+          "category_recall_5": {
+            "abnormal_interpretation": 1.0,
+            "acronym_alias": 1.0,
+            "confusable_lookalikes": 0.9583,
+            "noisy_typos_vague": 0.8194,
+            "patient_language": 1.0
+          }
+        }
+      }
+    },
+    "doc_structure": {
+      "strategy": "doc_structure",
+      "num_chunks": 554,
+      "avg_words_per_chunk": 109.2,
+      "index_time_sec": 39.29,
+      "modes": {
+        "dense": {
+          "hit_1": 0.8833,
+          "recall_3": 0.925,
+          "recall_5": 0.95,
+          "mrr_5": 0.925,
+          "ndcg_5": 0.9044,
+          "category_recall_5": {
+            "abnormal_interpretation": 1.0,
+            "acronym_alias": 1.0,
+            "confusable_lookalikes": 0.9167,
+            "noisy_typos_vague": 0.875,
+            "patient_language": 0.9583
+          }
+        },
+        "hybrid": {
+          "hit_1": 0.9,
+          "recall_3": 0.8889,
+          "recall_5": 0.9361,
+          "mrr_5": 0.9339,
+          "ndcg_5": 0.905,
+          "category_recall_5": {
+            "abnormal_interpretation": 1.0,
+            "acronym_alias": 1.0,
+            "confusable_lookalikes": 0.7917,
+            "noisy_typos_vague": 0.8889,
+            "patient_language": 1.0
+          }
+        }
+      }
+    }
+  }
+}

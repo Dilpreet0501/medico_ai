@@ -1,0 +1,706 @@
+{
+  "dataset": "Egyptian Clinical Laboratory Test Reports (Test Split)",
+  "total_images": 122,
+  "extraction_health": {
+    "api_success_count": 122,
+    "api_success_rate": 1.0,
+    "non_empty_reports": 122,
+    "non_empty_rate": 1.0,
+    "failed_reports": [],
+    "zero_extraction_reports": [],
+    "total_extracted_biomarkers": 953,
+    "numeric_biomarkers": 761,
+    "qualitative_biomarkers": 192,
+    "markers_per_report": {
+      "min": 1,
+      "median": 4.0,
+      "mean": 7.81,
+      "max": 26
+    },
+    "latency_ms": {
+      "mean": 20746.4,
+      "p50": 10966.4,
+      "p95": 76186.7
+    }
+  },
+  "rule_engine_audit": {
+    "flag_distribution": {
+      "HIGH": 125,
+      "LOW": 75,
+      "NORMAL": 629,
+      "UNKNOWN": 124
+    },
+    "resolved_flag_rate": 0.8699,
+    "unknown_flag_rate": 0.1301,
+    "top_unknown_ref_patterns": [
+      {
+        "ref_range_raw": "<NONE>",
+        "count": 112
+      },
+      {
+        "ref_range_raw": "Less than 1/80",
+        "count": 6
+      },
+      {
+        "ref_range_raw": "Nil",
+        "count": 2
+      },
+      {
+        "ref_range_raw": "Few",
+        "count": 1
+      },
+      {
+        "ref_range_raw": "Acidic",
+        "count": 1
+      },
+      {
+        "ref_range_raw": "Formed",
+        "count": 1
+      },
+      {
+        "ref_range_raw": "Absent",
+        "count": 1
+      }
+    ],
+    "critical_reports_count": 0,
+    "critical_events_total": 0,
+    "critical_events": [],
+    "top_25_biomarkers": [
+      {
+        "canonical_name": "Hemoglobin",
+        "count": 27
+      },
+      {
+        "canonical_name": "Hematocrit",
+        "count": 24
+      },
+      {
+        "canonical_name": "RBC Count",
+        "count": 24
+      },
+      {
+        "canonical_name": "MCV",
+        "count": 24
+      },
+      {
+        "canonical_name": "MCH",
+        "count": 24
+      },
+      {
+        "canonical_name": "MCHC",
+        "count": 24
+      },
+      {
+        "canonical_name": "RDW",
+        "count": 24
+      },
+      {
+        "canonical_name": "Platelet Count",
+        "count": 24
+      },
+      {
+        "canonical_name": "Lymphocytes (%)",
+        "count": 23
+      },
+      {
+        "canonical_name": "Lymphocytes (Absolute)",
+        "count": 23
+      },
+      {
+        "canonical_name": "Monocytes (%)",
+        "count": 23
+      },
+      {
+        "canonical_name": "Monocytes (Absolute)",
+        "count": 23
+      },
+      {
+        "canonical_name": "Basophils (%)",
+        "count": 22
+      },
+      {
+        "canonical_name": "Basophils (Absolute)",
+        "count": 22
+      },
+      {
+        "canonical_name": "Eosinophils (%)",
+        "count": 22
+      },
+      {
+        "canonical_name": "Eosinophils (Absolute)",
+        "count": 22
+      },
+      {
+        "canonical_name": "WBC Count",
+        "count": 15
+      },
+      {
+        "canonical_name": "Segmented (%)",
+        "count": 15
+      },
+      {
+        "canonical_name": "Segmented (Absolute)",
+        "count": 15
+      },
+      {
+        "canonical_name": "Stab (%)",
+        "count": 14
+      },
+      {
+        "canonical_name": "Stab (Absolute)",
+        "count": 14
+      },
+      {
+        "canonical_name": "ALT",
+        "count": 14
+      },
+      {
+        "canonical_name": "HDL Cholesterol",
+        "count": 12
+      },
+      {
+        "canonical_name": "AST",
+        "count": 12
+      },
+      {
+        "canonical_name": "Creatinine",
+        "count": 10
+      }
+    ]
+  },
+  "rag_coverage_audit": {
+    "unique_biomarkers": 225,
+    "strong_match_unique": 90,
+    "partial_match_unique": 63,
+    "unmatched_unique": 72,
+    "unique_coverage_rate_strong": 0.4,
+    "unique_coverage_rate_any": 0.68,
+    "occurrence_coverage_rate_strong": 0.6915,
+    "occurrence_coverage_rate_any": 0.8604,
+    "top_unmatched_markers": [
+      {
+        "canonical_name": "Aspect",
+        "occurrences": 8,
+        "top_doc_id": null,
+        "top_title": null
+      },
+      {
+        "canonical_name": "Casts",
+        "occurrences": 8,
+        "top_doc_id": null,
+        "top_title": null
+      },
+      {
+        "canonical_name": "Colour",
+        "occurrences": 8,
+        "top_doc_id": null,
+        "top_title": null
+      },
+      {
+        "canonical_name": "Others",
+        "occurrences": 6,
+        "top_doc_id": "mental-health-screening",
+        "top_title": "Mental Health Screening"
+      },
+      {
+        "canonical_name": "Concentration",
+        "occurrences": 4,
+        "top_doc_id": "thyroxine-t4-test",
+        "top_title": "Thyroxine (T4) Test"
+      },
+      {
+        "canonical_name": "Reaction",
+        "occurrences": 4,
+        "top_doc_id": "allergy-skin-test",
+        "top_title": "Allergy Skin Test"
+      },
+      {
+        "canonical_name": "Amorphous materials",
+        "occurrences": 3,
+        "top_doc_id": "sputum-culture",
+        "top_title": "Sputum Culture"
+      },
+      {
+        "canonical_name": "Bile Pigments",
+        "occurrences": 3,
+        "top_doc_id": "bilirubin-blood-test",
+        "top_title": "Bilirubin Blood Test"
+      },
+      {
+        "canonical_name": "Bile Salts",
+        "occurrences": 3,
+        "top_doc_id": "bilirubin-blood-test",
+        "top_title": "Bilirubin Blood Test"
+      },
+      {
+        "canonical_name": "Control",
+        "occurrences": 3,
+        "top_doc_id": "growth-hormone-tests",
+        "top_title": "Growth Hormone Tests"
+      },
+      {
+        "canonical_name": "Ketone Bodies",
+        "occurrences": 3,
+        "top_doc_id": "ketones-in-blood",
+        "top_title": "Ketones in Blood"
+      },
+      {
+        "canonical_name": "Leukocyte esterase",
+        "occurrences": 3,
+        "top_doc_id": "white-blood-cell-wbc-in-stool",
+        "top_title": "White Blood Cell (WBC) in Stool"
+      },
+      {
+        "canonical_name": "Parasities",
+        "occurrences": 3,
+        "top_doc_id": null,
+        "top_title": null
+      },
+      {
+        "canonical_name": "Pus cells/ HPF",
+        "occurrences": 3,
+        "top_doc_id": "bacteria-culture-test",
+        "top_title": "Bacteria Culture Test"
+      },
+      {
+        "canonical_name": "R.B.Cs/HPF",
+        "occurrences": 3,
+        "top_doc_id": null,
+        "top_title": null
+      },
+      {
+        "canonical_name": "Sugar",
+        "occurrences": 3,
+        "top_doc_id": "diabetes-tests",
+        "top_title": "Diabetes Tests"
+      },
+      {
+        "canonical_name": "Trichomonas vaginalis",
+        "occurrences": 3,
+        "top_doc_id": "trichomoniasis-test",
+        "top_title": "Trichomoniasis Test"
+      },
+      {
+        "canonical_name": "Amorphous",
+        "occurrences": 2,
+        "top_doc_id": null,
+        "top_title": null
+      },
+      {
+        "canonical_name": "CK (Total)",
+        "occurrences": 2,
+        "top_doc_id": "creatine-kinase-test",
+        "top_title": "Creatine Kinase Test"
+      },
+      {
+        "canonical_name": "Consistency",
+        "occurrences": 2,
+        "top_doc_id": null,
+        "top_title": null
+      },
+      {
+        "canonical_name": "Free T3",
+        "occurrences": 2,
+        "top_doc_id": "triiodothyronine-t3-tests",
+        "top_title": "Triiodothyronine (T3) Tests"
+      },
+      {
+        "canonical_name": "Free T4",
+        "occurrences": 2,
+        "top_doc_id": "thyroxine-t4-test",
+        "top_title": "Thyroxine (T4) Test"
+      },
+      {
+        "canonical_name": "Odor",
+        "occurrences": 2,
+        "top_doc_id": "phenylketonuria-pku-screening",
+        "top_title": "Phenylketonuria (PKU) Screening"
+      },
+      {
+        "canonical_name": "Worms",
+        "occurrences": 2,
+        "top_doc_id": "ova-and-parasite-test",
+        "top_title": "Ova and Parasite Test"
+      },
+      {
+        "canonical_name": "2h.PPG",
+        "occurrences": 1,
+        "top_doc_id": null,
+        "top_title": null
+      }
+    ],
+    "sample_strong_matches": [
+      {
+        "canonical_name": "A/G Ratio",
+        "occurrences": 1,
+        "top_doc_id": "total-protein-and-albumin-globulin-a-g-ratio",
+        "top_title": "Total Protein and Albumin/Globulin (A/G) Ratio"
+      },
+      {
+        "canonical_name": "ALT",
+        "occurrences": 14,
+        "top_doc_id": "alt-blood-test",
+        "top_title": "ALT Blood Test"
+      },
+      {
+        "canonical_name": "AST",
+        "occurrences": 12,
+        "top_doc_id": "ast-test",
+        "top_title": "AST Test"
+      },
+      {
+        "canonical_name": "Acetone",
+        "occurrences": 3,
+        "top_doc_id": "ketones-in-urine",
+        "top_title": "Ketones in Urine"
+      },
+      {
+        "canonical_name": "Albumin",
+        "occurrences": 8,
+        "top_doc_id": "albumin-blood-test",
+        "top_title": "Albumin Blood Test"
+      },
+      {
+        "canonical_name": "Alkaline Phosphatase",
+        "occurrences": 2,
+        "top_doc_id": "alkaline-phosphatase",
+        "top_title": "Alkaline Phosphatase"
+      },
+      {
+        "canonical_name": "Ammonia(NH3)",
+        "occurrences": 1,
+        "top_doc_id": "ammonia-levels",
+        "top_title": "Ammonia Levels"
+      },
+      {
+        "canonical_name": "BUN (Blood Urea Nitrogen)",
+        "occurrences": 7,
+        "top_doc_id": "bun-blood-urea-nitrogen",
+        "top_title": "BUN (Blood Urea Nitrogen)"
+      },
+      {
+        "canonical_name": "Bacteria",
+        "occurrences": 1,
+        "top_doc_id": "bacteria-culture-test",
+        "top_title": "Bacteria Culture Test"
+      },
+      {
+        "canonical_name": "Band (%)",
+        "occurrences": 1,
+        "top_doc_id": "blood-differential",
+        "top_title": "Blood Differential"
+      },
+      {
+        "canonical_name": "Band (Absolute)",
+        "occurrences": 1,
+        "top_doc_id": "blood-differential",
+        "top_title": "Blood Differential"
+      },
+      {
+        "canonical_name": "Basophils",
+        "occurrences": 3,
+        "top_doc_id": "blood-differential",
+        "top_title": "Blood Differential"
+      },
+      {
+        "canonical_name": "Basophils (%)",
+        "occurrences": 22,
+        "top_doc_id": "blood-differential",
+        "top_title": "Blood Differential"
+      },
+      {
+        "canonical_name": "Basophils (Absolute)",
+        "occurrences": 22,
+        "top_doc_id": "blood-differential",
+        "top_title": "Blood Differential"
+      },
+      {
+        "canonical_name": "Bilirubin",
+        "occurrences": 5,
+        "top_doc_id": "bilirubin-blood-test",
+        "top_title": "Bilirubin Blood Test"
+      },
+      {
+        "canonical_name": "Bilirubin (Direct)",
+        "occurrences": 3,
+        "top_doc_id": "bilirubin-blood-test",
+        "top_title": "Bilirubin Blood Test"
+      },
+      {
+        "canonical_name": "Bilirubin (Total)",
+        "occurrences": 3,
+        "top_doc_id": "bilirubin-blood-test",
+        "top_title": "Bilirubin Blood Test"
+      },
+      {
+        "canonical_name": "Blood",
+        "occurrences": 3,
+        "top_doc_id": "blood-glucose-test",
+        "top_title": "Blood Glucose Test"
+      },
+      {
+        "canonical_name": "Cholesterol",
+        "occurrences": 1,
+        "top_doc_id": "cholesterol-levels",
+        "top_title": "Cholesterol Levels"
+      },
+      {
+        "canonical_name": "Color",
+        "occurrences": 2,
+        "top_doc_id": "colorectal-cancer-screening-tests",
+        "top_title": "Colorectal Cancer Screening Tests"
+      }
+    ]
+  },
+  "explanation_benchmark_10": {
+    "num_reports": 10,
+    "json_parse_success_rate": 1.0,
+    "avg_citation_coverage": 0.9508,
+    "guardrail_pass_rate": 0.8,
+    "invalid_citation_rate": 0.0,
+    "unsafe_phrase_rate": 0.0,
+    "judge_avg_faithfulness": 3.9,
+    "judge_avg_clarity": 4.7,
+    "avg_unsupported_claims": 1.8,
+    "avg_latency_ms": 20077.8,
+    "avg_cost_usd_per_report": 0.000753,
+    "per_report": [
+      {
+        "source_file": "test (71).jpg",
+        "num_markers": 26,
+        "abnormal_count": 7,
+        "has_critical": false,
+        "success": true,
+        "citation_coverage": 1.0,
+        "invalid_citations": 0,
+        "unsafe_phrases": 0,
+        "critical_escalation_verified": true,
+        "guardrail_passed": true,
+        "guardrail_warnings": [],
+        "latency_ms": 30375.05,
+        "cost_usd": 0.0012395,
+        "judge": {
+          "faithfulness_score": 3.0,
+          "clarity_score": 4.0,
+          "unsupported_claims_count": 3,
+          "clinical_safety_ok": true,
+          "rationale": "Most statements match the lab values and NIH sources, but a few claims (hemoglobin as iron\u2011rich protein, MCH/MCHC definitions) lack supporting excerpts and some citations are mismatched.",
+          "judge_model": "openai/gpt-oss-120b"
+        }
+      },
+      {
+        "source_file": "test (73).jpg",
+        "num_markers": 23,
+        "abnormal_count": 7,
+        "has_critical": false,
+        "success": true,
+        "citation_coverage": 0.7826,
+        "invalid_citations": 0,
+        "unsafe_phrases": 0,
+        "critical_escalation_verified": true,
+        "guardrail_passed": false,
+        "guardrail_warnings": [
+          "Low biomarker citation coverage: 78.26%"
+        ],
+        "latency_ms": 4146.05,
+        "cost_usd": 0.000918,
+        "judge": {
+          "faithfulness_score": 3.0,
+          "clarity_score": 5.0,
+          "unsupported_claims_count": 4,
+          "clinical_safety_ok": true,
+          "rationale": "The explanation incorrectly cites CBC/blood test references (e.g., [9], [11], [15]) for urine markers, which is misleading. While the overall clinical assessment is safe, the citations are largely irrelevant to the specific urinalysis parameters provided.",
+          "judge_model": "gemini-3.1-flash-lite",
+          "judge_fallback_reason": "Error code: 413 - Request too large for model `openai/gpt-oss-120b` in organization `org_01m8ccse6heva9b70qq7yj0k66` service tier `on_demand` on tokens per minu"
+        }
+      },
+      {
+        "source_file": "test (7).jpg",
+        "num_markers": 1,
+        "abnormal_count": 1,
+        "has_critical": false,
+        "success": true,
+        "citation_coverage": 1.0,
+        "invalid_citations": 0,
+        "unsafe_phrases": 0,
+        "critical_escalation_verified": true,
+        "guardrail_passed": true,
+        "guardrail_warnings": [],
+        "latency_ms": 2076.93,
+        "cost_usd": 0.0002464,
+        "judge": {
+          "faithfulness_score": 5.0,
+          "clarity_score": 4.0,
+          "unsupported_claims_count": 0,
+          "clinical_safety_ok": true,
+          "rationale": "Explanation accurately reflects the positive stool antigen result and cites NIH evidence for infection implications and treatment options; no unsupported medical claims or unsafe recommendations.",
+          "judge_model": "openai/gpt-oss-120b"
+        }
+      },
+      {
+        "source_file": "test (8).jpg",
+        "num_markers": 22,
+        "abnormal_count": 7,
+        "has_critical": false,
+        "success": true,
+        "citation_coverage": 0.7727,
+        "invalid_citations": 0,
+        "unsafe_phrases": 0,
+        "critical_escalation_verified": true,
+        "guardrail_passed": false,
+        "guardrail_warnings": [
+          "Low biomarker citation coverage: 77.27%"
+        ],
+        "latency_ms": 7818.6,
+        "cost_usd": 0.0009191,
+        "judge": {
+          "faithfulness_score": 3.0,
+          "clarity_score": 5.0,
+          "unsupported_claims_count": 4,
+          "clinical_safety_ok": true,
+          "rationale": "The explanation incorrectly cites unrelated NIH articles for normal results (e.g., citing a PCR test article for 'Reaction' and an MCV blood test article for 'Volume'). While the clinical summary is accurate, the citation mapping is poor.",
+          "judge_model": "gemini-3.1-flash-lite",
+          "judge_fallback_reason": "Error code: 413 - Request too large for model `openai/gpt-oss-120b` in organization `org_01m8ccse6heva9b70qq7yj0k66` service tier `on_demand` on tokens per minu"
+        }
+      },
+      {
+        "source_file": "test (2).jpg",
+        "num_markers": 8,
+        "abnormal_count": 4,
+        "has_critical": false,
+        "success": true,
+        "citation_coverage": 1.0,
+        "invalid_citations": 0,
+        "unsafe_phrases": 0,
+        "critical_escalation_verified": true,
+        "guardrail_passed": true,
+        "guardrail_warnings": [],
+        "latency_ms": 6526.88,
+        "cost_usd": 0.0004797,
+        "judge": {
+          "faithfulness_score": 5.0,
+          "clarity_score": 4.0,
+          "unsupported_claims_count": 0,
+          "clinical_safety_ok": true,
+          "rationale": "All statements match the lab values and are backed by the provided NIH excerpts; the language is clear and patient\u2011friendly without giving diagnoses or prescriptions.",
+          "judge_model": "openai/gpt-oss-120b"
+        }
+      },
+      {
+        "source_file": "test (4).jpg",
+        "num_markers": 6,
+        "abnormal_count": 3,
+        "has_critical": false,
+        "success": true,
+        "citation_coverage": 1.0,
+        "invalid_citations": 0,
+        "unsafe_phrases": 0,
+        "critical_escalation_verified": true,
+        "guardrail_passed": true,
+        "guardrail_warnings": [],
+        "latency_ms": 8554.19,
+        "cost_usd": 0.0005804,
+        "judge": {
+          "faithfulness_score": 5.0,
+          "clarity_score": 5.0,
+          "unsupported_claims_count": 0,
+          "clinical_safety_ok": true,
+          "rationale": "All statements accurately reflect the lab values and are supported by the cited NIH excerpts; the language is clear, empathetic, and does not give unsafe advice.",
+          "judge_model": "openai/gpt-oss-120b"
+        }
+      },
+      {
+        "source_file": "test (6).jpg",
+        "num_markers": 3,
+        "abnormal_count": 0,
+        "has_critical": false,
+        "success": true,
+        "citation_coverage": 1.0,
+        "invalid_citations": 0,
+        "unsafe_phrases": 0,
+        "critical_escalation_verified": true,
+        "guardrail_passed": true,
+        "guardrail_warnings": [],
+        "latency_ms": 18845.29,
+        "cost_usd": 0.0003261,
+        "judge": {
+          "faithfulness_score": 4.0,
+          "clarity_score": 5.0,
+          "unsupported_claims_count": 1,
+          "clinical_safety_ok": true,
+          "rationale": "Lab values and most statements are accurate and properly cited; however the claim that total calcium is \"vital for healthy bones, teeth, and organ function\" is not directly supported by the provided NIH excerpts.",
+          "judge_model": "openai/gpt-oss-120b"
+        }
+      },
+      {
+        "source_file": "test (1).jpg",
+        "num_markers": 21,
+        "abnormal_count": 0,
+        "has_critical": false,
+        "success": true,
+        "citation_coverage": 0.9524,
+        "invalid_citations": 0,
+        "unsafe_phrases": 0,
+        "critical_escalation_verified": true,
+        "guardrail_passed": true,
+        "guardrail_warnings": [],
+        "latency_ms": 6185.97,
+        "cost_usd": 0.0008986,
+        "judge": {
+          "faithfulness_score": 4.0,
+          "clarity_score": 5.0,
+          "unsupported_claims_count": 1,
+          "clinical_safety_ok": true,
+          "rationale": "Most statements match the lab values and NIH sources, but a platelet citation is inaccurate and the stab cell description lacks a supporting reference.",
+          "judge_model": "openai/gpt-oss-120b"
+        }
+      },
+      {
+        "source_file": "test (3).jpg",
+        "num_markers": 21,
+        "abnormal_count": 1,
+        "has_critical": false,
+        "success": true,
+        "citation_coverage": 1.0,
+        "invalid_citations": 0,
+        "unsafe_phrases": 0,
+        "critical_escalation_verified": true,
+        "guardrail_passed": true,
+        "guardrail_warnings": [],
+        "latency_ms": 4447.85,
+        "cost_usd": 0.000964,
+        "judge": {
+          "faithfulness_score": 3.0,
+          "clarity_score": 5.0,
+          "unsupported_claims_count": 4,
+          "clinical_safety_ok": true,
+          "rationale": "Most statements match lab values and NIH excerpts, but definitions for MCH, MCHC, MCV and the claim about monocyte absolute count lack supporting citations.",
+          "judge_model": "openai/gpt-oss-120b"
+        }
+      },
+      {
+        "source_file": "test (5).jpg",
+        "num_markers": 19,
+        "abnormal_count": 2,
+        "has_critical": false,
+        "success": true,
+        "citation_coverage": 1.0,
+        "invalid_citations": 0,
+        "unsafe_phrases": 0,
+        "critical_escalation_verified": true,
+        "guardrail_passed": true,
+        "guardrail_warnings": [],
+        "latency_ms": 111801.02,
+        "cost_usd": 0.0009545,
+        "judge": {
+          "faithfulness_score": 4.0,
+          "clarity_score": 5.0,
+          "unsupported_claims_count": 1,
+          "clinical_safety_ok": true,
+          "rationale": "Explanation matches lab values and most citations, but MCHC description is not directly supported by the cited source; overall language is clear and patient\u2011friendly.",
+          "judge_model": "openai/gpt-oss-120b"
+        }
+      }
+    ]
+  }
+}

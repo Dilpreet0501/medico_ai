@@ -1,0 +1,30 @@
+# Virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secrets & local env
+.env
+.env.local
+
+# Generated vector stores & temp eval outputs
+data/chroma_db/
+data/qdrant_db/
+data/flashrank_cache/
+data/knowledge_base/*.npy
+data/knowledge_base/*.sha256
+data/real_reports/
+data/adversarial_reports/
+data/local_private/
+data/ocr_cache/
+eval/results/*.tmp
+eval/results/*checkpoint*.jsonl
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
