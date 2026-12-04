@@ -1,6 +1,7 @@
 """FastAPI backend service for MedicoAI lab report analysis and follow-up chat."""
 
 from contextlib import asynccontextmanager
+import inspect
 import json
 from pathlib import Path
 import tempfile
@@ -107,12 +108,19 @@ async def lifespan(app: FastAPI):
         retriever.close()
 
 
-app = FastAPI(
-    title="MedicoAI API",
-    description="Multimodal medical lab report extraction, deterministic validation, NIH MedlinePlus RAG, and safety-guarded explanation API.",
-    version="1.0.0",
-    lifespan=lifespan,
-)
+_app_kwargs: dict[str, object] = {
+    "title": "MedicoAI API",
+    "description": (
+        "Multimodal medical lab report extraction, deterministic validation, "
+        "NIH MedlinePlus RAG, and safety-guarded explanation API."
+    ),
+    "version": "1.0.0",
+    "lifespan": lifespan,
+}
+if "telemetry" in inspect.signature(FastAPI.__init__).parameters:
+    _app_kwargs["telemetry"] = {"tracing": False, "metrics": False, "logs": False}
+
+app = FastAPI(**_app_kwargs)
 
 app.add_middleware(
     CORSMiddleware,
