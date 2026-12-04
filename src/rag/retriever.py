@@ -2,11 +2,13 @@
 
 import json
 import re
+import threading
 from typing import Literal
 
 from fastembed import TextEmbedding
 from flashrank import Ranker, RerankRequest
 from qdrant_client import QdrantClient
+from qdrant_client.models import Distance, PointStruct, VectorParams
 from rank_bm25 import BM25Okapi
 
 from src.config import settings
@@ -63,6 +65,7 @@ class HybridRetriever:
         self._bm25 = BM25Okapi(tokenized_corpus)
 
         # Lazy-loaded heavy/locked components so BM25-only calls don't touch Qdrant lock
+        self._qdrant_lock = threading.Lock()
         self._qdrant: QdrantClient | None = None
         self._embedder: TextEmbedding | None = None
         self._ranker: Ranker | None = None
@@ -80,14 +83,51 @@ class HybridRetriever:
             self._qdrant = None
 
     def _get_qdrant(self) -> QdrantClient:
-        if self._qdrant is None:
-            if not settings.qdrant_dir.exists():
-                raise FileNotFoundError(
-                    f"Qdrant DB not found at {settings.qdrant_dir}. "
-                    "Run `python -m src.rag.indexer` first."
+        with self._qdrant_lock:
+            if self._qdrant is not None:
+                return self._qdrant
+
+            try:
+                settings.qdrant_dir.mkdir(parents=True, exist_ok=True)
+                client = QdrantClient(path=str(settings.qdrant_dir))
+            except OSError:
+                client = QdrantClient(":memory:")
+
+            try:
+                has_collection = client.collection_exists(settings.qdrant_collection)
+                needs_index = (
+                    not has_collection
+                    or client.count(settings.qdrant_collection).count == 0
                 )
-            self._qdrant = QdrantClient(path=str(settings.qdrant_dir))
-        return self._qdrant
+                if needs_index:
+                    embedder = self._get_embedder()
+                    texts = [c.contextual_text for c in self.chunks]
+                    vectors = [vec.tolist() for vec in embedder.embed(texts, batch_size=32)]
+                    vector_dim = len(vectors[0])
+                    if not has_collection:
+                        client.create_collection(
+                            collection_name=settings.qdrant_collection,
+                            vectors_config=VectorParams(size=vector_dim, distance=Distance.COSINE),
+                        )
+                    points = [
+                        PointStruct(
+                            id=idx,
+                            vector=vectors[idx],
+                            payload=self.chunks[idx].model_dump(),
+                        )
+                        for idx in range(len(self.chunks))
+                    ]
+                    for start in range(0, len(points), 64):
+                        client.upsert(
+                            collection_name=settings.qdrant_collection,
+                            points=points[start : start + 64],
+                        )
+            except Exception:
+                client.close()
+                raise
+
+            self._qdrant = client
+            return self._qdrant
 
     def _get_embedder(self) -> TextEmbedding:
         if self._embedder is None:

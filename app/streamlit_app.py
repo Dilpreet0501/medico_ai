@@ -2,6 +2,14 @@
 
 import html
 import os
+from pathlib import Path
+import sys
+import threading
+import time
+
+_PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(_PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(_PROJECT_ROOT))
 
 import altair as alt
 import httpx
@@ -11,6 +19,54 @@ import streamlit as st
 from src.generation.prompts import MEDICAL_DISCLAIMER
 
 API_BASE_URL = os.getenv("MEDICO_API_URL", "http://127.0.0.1:8000").rstrip("/")
+
+
+def _sync_streamlit_secrets_to_env() -> None:
+    """Copy Streamlit Cloud Secrets (e.g. GEMINI_API_KEY, GROQ_API_KEY) into os.environ."""
+    global API_BASE_URL
+    try:
+        for key, val in st.secrets.items():
+            if isinstance(val, (str, int, float, bool)):
+                os.environ.setdefault(str(key), str(val))
+    except Exception:
+        return
+    API_BASE_URL = os.getenv("MEDICO_API_URL", API_BASE_URL).rstrip("/")
+
+
+@st.cache_resource(show_spinner="Starting MedicoAI clinical engine (first boot may take ~20s)...")
+def _ensure_embedded_api_started(api_base_url: str) -> bool:
+    """Auto-launch FastAPI in a background thread for single-process hosts like Streamlit Cloud."""
+    try:
+        r = httpx.get(f"{api_base_url}/health", timeout=1.5)
+        if r.status_code == 200:
+            return True
+    except Exception:
+        pass
+
+    if not api_base_url.startswith(("http://127.0.0.1:8000", "http://localhost:8000")):
+        return False
+
+    _sync_streamlit_secrets_to_env()
+    import uvicorn
+
+    class _BackgroundUvicornServer(uvicorn.Server):
+        def install_signal_handlers(self) -> None:
+            pass
+
+    config = uvicorn.Config("api.main:app", host="127.0.0.1", port=8000, log_level="warning")
+    server = _BackgroundUvicornServer(config)
+    threading.Thread(target=server.run, daemon=True).start()
+
+    deadline = time.monotonic() + 25.0
+    while time.monotonic() < deadline:
+        try:
+            r = httpx.get(f"{api_base_url}/health", timeout=1.0)
+            if r.status_code == 200:
+                return True
+        except Exception:
+            pass
+        time.sleep(0.4)
+    return False
 
 _SEVERITY_ORDER: dict[str, int] = {
     "CRITICAL_HIGH": 0,
@@ -978,6 +1034,8 @@ def main() -> None:
     )
     _inject_clean_css()
     _init_session_state()
+    _sync_streamlit_secrets_to_env()
+    _ensure_embedded_api_started(API_BASE_URL)
 
     health_data, health_err = _fetch_health()
 
